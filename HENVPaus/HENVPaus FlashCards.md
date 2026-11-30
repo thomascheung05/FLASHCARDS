@@ -1426,7 +1426,7 @@ HCO3- ⇌ H(+) + CO3 (2-)
 Dissolved Inorganic Carbon  
 DIC = [H2CO3] + [HCO3-] + [CO3 2-]
 
-**At equilibrium what is the proportion of DIC:**  
+**At equilibrium in sea water what is the proportion of DIC:**  
 Bicarbonate = 90%  
 Carbonate = 10%  
 Carbonic acid = 0.5%
