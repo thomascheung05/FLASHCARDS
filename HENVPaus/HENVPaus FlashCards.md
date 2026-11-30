@@ -1325,7 +1325,7 @@ Very dry soil absorbs water slowly
 ![](image-11.png)
 
 **On the E-P map, where is evap > precip:**  
-Subsidence regions (subtropics)
+Subtropics (subsidence regions)
 
 **What is the intensification of the water cycle:**  
 As earth warms more water evaporates from the ocean  
@@ -1460,7 +1460,7 @@ Excess of bases over acids in water
 Alk = [HCO3-] + 2[CO3 2-] + [OH-] - [H+] + [B(OH)4-] + minor bases
 
 **Total alkalinity is dominated by:**  
-Bicarbonate H2CO3 and carbonate ions
+Bicarbonate H2CO3 and carbonate ions CO3
 
 **What are the 3 ocean carbon pumps:**  
 \- Soft tissue pump  
