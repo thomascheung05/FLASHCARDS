@@ -1413,6 +1413,7 @@ Shallow soil layers (savannas, Africa)
 **What is the ocean-atmosphere CO2 flux equation:**  
 ΦCO2 = kCO2 (pW - pA)  
 Flux is proportional to partial pressure difference between water and air
+(k is a constant)
 
 **What is the inorganic ocean carbon cycle:**  
 Equilibrium between carbonic acid (H2CO3), bicarbonate (HCO3-) and carbonate ions (CO3 2-)
@@ -1427,9 +1428,9 @@ Dissolved Inorganic Carbon
 DIC = [H2CO3] + [HCO3-] + [CO3 2-]
 
 **At equilibrium in sea water what is the proportion of DIC:**  
-Bicarbonate = 90%  
-Carbonate = 10%  
-Carbonic acid = 0.5%
+Bicarbonate (HCO3) = 90%  
+Carbonate (CO3) = 10%  
+Carbonic acid (H2CO3) = 0.5%
 
 **What is the chemical buffer reaction:**  
 CO2 + CO3 (2-) + H2O ⇌ 2HCO3(-)
@@ -1460,7 +1461,7 @@ Excess of bases over acids in water
 Alk = [HCO3-] + 2[CO3 2-] + [OH-] - [H+] + [B(OH)4-] + minor bases
 
 **Total alkalinity is dominated by:**  
-Bicarbonate H2CO3 and carbonate ions CO3
+Bicarbonate HCO3 and carbonate ions CO3 through this reaction HCO3- ⇌ H(+) + CO3 (2-)
 
 **What are the 3 ocean carbon pumps:**  
 \- Soft tissue pump  
@@ -1468,9 +1469,9 @@ Bicarbonate H2CO3 and carbonate ions CO3
 \- Solubility pump
 
 **What is the soft tissue pump (3):**  
-\- Phytoplankton photosynthesis turns CO2 and water into organic matter  
-\- Organic matter remineralised back to inorganic carbon by respiration  
-\- A fraction sinks from surface to depth
+\- Phytoplankton photosynthesis turns CO2 and water into OM 
+\- Organic matter can dissociate into DIC through respiration and remineralization
+\- A fraction of OM sinks from surface to depth
 
 **What is the photosynthesis equation:**  
 6CO2 + 6H2O ⇌ C6H12O6 + 6O2
@@ -1481,44 +1482,53 @@ Ca2+ + 2HCO3- ⇌ CaCO3 + CO2 + H2O
 
 **Why is the carbonate pump important:**  
 Influences both DIC and Alk  
-Decreases Alk which means losing CO3 (decreases by factor 2)
+\- 1 carbon out of 2 is sequestered (in CaCO3 while CO2 escpaes)
+\- But we loose 2 bicarbonate so loose 2 carbonate
+\- Water looses ability to buffer carbon, less carbon is put in ocean
 
 **Where does calcite and aragonite dissolve:**  
-At depth, after particles and dead organisms fall
+At depth with cold and high pressure, after particles and dead organisms fall
+
+**What influenece does calcite/aragonite dissolivng has:**
+Restores DIC and ALK at deeper depths 
+CaCO3 + CO2 + H2O ⇌ Ca2+ + 2HCO3-  
 
 **What is the solubility pump:**  
-Cold surface water sinks at high latitudes  
-Cold = high CO2 solubility = high DIC
+Cold DIC rich surface water sinks (like at high latitudes)  
 
 **Because of the 3 pumps DIC is ... at depth:**  
-~15% higher than at surface  
-Makes atmospheric CO2 lower than if ocean was homogeneous
+~15% higher than at surface
 
-**What happens when deep water upwells:**  
-CO2 escapes due to high DIC and less solubility  
-Partially compensated by biological activity
+**What it the consequence of DIC being higher at depth:**
+Makes atmospheric CO2 lower than if ocean was homogeneous (it can't escape)
+
+** In what situation is deep ocean carbon released into the atmosphere:**
+When there is upwelling
 
 **What is the saturation state Ω:**  
 Ω = [Ca2+] x [CO3 2-] (dissolved stuff) / [CaCO3] (Shell / Skeleton (aragonite))
+![](image-13.png)
 
 **What do the saturation states mean (3):**  
 Ω = 1 = equilibrium (no dissolving or precipitating)  
 Ω > 1 = supersaturated (aragonite precipitates)  
 Ω < 1 = undersaturated (aragonite dissolves)
 
-**What is ocean acidification:**  
-CO2 added to sea surface increases acidity
+**What is the relevanec of the Calcium saturation state for long term carbon cycle:**
+Determines how much CaCO3 makes it to the bottom to get buried ans stored 
 
-**What is the effect of ocean acidification:**  
-Less aragonite = more acidic  
-Shells dissolve, coral bleaching
+**What is the glacial-carbon pump positive feedback:**  
+\- Colder -> glaciation -> Ocean holds more CO2 -> Colder 
+\- Bio pump becomes more efficient
 
-**Glacial carbon cycle is what kind of feedback:**  
-Positive
+**What is the CO2 and Methance concentration difference between glaical and interglacial period and how much radiative forcing is this equivalent to:**
+CO2 = 80ppm
+Methane = 300 ppb
+3 W/m^2
 
 **Can the biosphere explain the glacial CO2 decrease and why:**  
 No  
-Less land for vegetation, drier, more deserts = less carbon storage on land  
+Less land for vegetation, drier, more deserts = less carbon stored on land  
 (+20 ppm in glacial period)
 
 **Can the geological carbon cycle explain the glacial CO2 decrease and why:**  
@@ -1553,9 +1563,13 @@ Mostly in shallow seas
 
 **What is metamorphism in the long term carbon cycle:**  
 During subduction limestone transformed into silico-calcic rocks  
-Releases CO2 back to atmosphere through volcanoes
+CaCO3 + SiO2 → CaSiO3 + CO2
+
+**When is matamorphised CO2 returned to atmosphere:**
+Volcanic eruption 
 
 **What is weathering in the long term carbon cycle (2):**  
+CaSiO3 + H2CO3 → CaCO3 + SiO2 + H2O
 \- Calcium silicate rocks lifted to surface are weathered  
 \- Products carried by rivers to ocean
 
@@ -2086,3 +2100,387 @@ Managing risks by reducing vulnerability and exposure
 \- reduce vulnerability  
 \- prepare, respond, recover  
 \- transfer and share risks
+
+## Lecture 8.1:
+
+### Paleoclimate
+
+**What does paleoclimate mean (etymology):**  
+Palaiò (paleo) = ancient  
+Klima (klino) = inclination / tilt  
+So climate of the past
+
+**What are the 4 timescales of climate variability and their range:**  
+\- Tectonic (millions to billions of yrs, 10^6 - 10^9)  
+\- Orbital (tens to hundreds of thousands of yrs, 10^4 - 10^5)  
+\- Millennial (10^3 yrs)  
+\- Historical (10^0 - 10^2 yrs)
+
+**The timescale of climate variations is set by:**  
+Both the forcing and internal dynamics
+
+**How much weaker was solar luminosity early in Earth's history:**  
+~25-30% weaker
+
+**What would we expect from a weaker early sun and what actually happened:**  
+We would expect a colder (frozen) Earth but it was actually warm
+
+**What are the 2 tectonic-scale controls on climate:**  
+\- Position of the continents (polar position hypothesis)  
+\- Quantity of CO2 (controlled by volcanoes or by weathering)
+
+**What is the polar position hypothesis:**  
+Ice sheets can only form when continents are at high (polar) latitudes, because you need stable land at high latitudes for ice sheets to grow
+
+**Why is there no ocean floor older than ~280 My:**  
+Ocean crust gets recycled through subduction; before that there was a single continent (Pangea) and a single ocean (Panthalassa)
+
+**How fast does new lithosphere form at spreading ridges:**  
+About the speed a fingernail grows
+
+**How do we know the spreading rate changed through time:**  
+Magnetic field inversions are recorded as magnetic stripes in the ocean floor, so the width of stripes of known age tells us how fast the sea floor spread
+
+**What is a glacial period vs an interglacial:**  
+Glacial = ice sheets are growing  
+Interglacial = ice sheets are not growing or are receding
+
+**Why are we technically still in a glacial time (ice age):**  
+Because we still have ice sheets (Antarctica and Greenland)
+
+**When did the Greenland ice sheet form:**  
+~2.5 million years ago
+
+**Tectonics controls the amount of CO2 stored in the ... relative to the ...:**  
+Atmosphere  
+Solid Earth
+
+**What is the BLAG hypothesis:**  
+CO2 is controlled by volcanoes. Faster sea floor spreading = more volcanic activity and subduction = more CO2 outgassing = warmer climate
+
+**How much faster was global mean spreading 100 Myr ago:**  
+Up to ~50% faster than today
+
+**What is the weathering hypothesis:**  
+CO2 is controlled by weathering. More uplift / mountains increases weathering and erosion which removes CO2 from the atmosphere = cooler climate
+
+**What is physical weathering, give an example:**  
+Disintegration of rocks without chemical change  
+\- Thermal stress (insolation / frost)  
+\- Ocean waves  
+\- Pressure release
+
+**What is chemical weathering, give an example:**  
+Changes the composition of rocks, often when water interacts with minerals  
+\- Dissolution  
+\- Carbonation
+
+**How does physical weathering help chemical weathering:**  
+More physical weathering = more surface area for chemical weathering / CO2 reactions
+
+**Why does more uplift increase weathering (2):**  
+\- More rock fracturing  
+\- More orographic precipitation
+
+**What 3 factors other than uplift affect weathering and how:**  
+\- Temperature: increase raises weathering (~2x per 10°C)  
+\- Precipitation: increase raises weathering / erosion  
+\- Vegetation: increase raises weathering (~2 to 10x faster, roots break rocks), and vegetation increases with temp and CO2
+
+**What is the weathering thermostat:**  
+Weathering is a negative feedback for CO2. When temp rises, weathering rates increase and remove more CO2, cooling the climate (and vice versa)
+
+**What are the 3 orbital parameters and their periods:**  
+\- Eccentricity (ε 0.005 to 0.06): ~100 000 yrs  
+\- Tilt / obliquity (22 to 24.5°): ~41 000 yrs  
+\- Precession of the perihelion: ~19 to 24 000 yrs
+
+**What is eccentricity:**  
+How elliptical Earth's orbit around the sun is
+
+**For ice sheets to grow do we care more about cold winters or cold summers and why:**  
+Cold summers, so the snow doesn't melt. Winters can't be too cold or else there is no precipitation
+
+**What eccentricity and orbital position favours ice sheet growth:**  
+Strong ellipse (high eccentricity) where the NH is far from the sun during summer
+
+**What tilt favours a glacial period and why:**  
+Small tilt, because it gives less hot summers at high latitudes
+
+**What does tilt control:**  
+The seasonal contrast and the latitudinal distribution of insolation (with a 90° tilt the poles would get more annual insolation than the equator)
+
+**What is precession:**  
+Change in the position of the perihelion (when Earth is closest to the sun) relative to the seasons
+
+**11 500 yrs ago, what was different about NH summer insolation compared to today:**  
+The perihelion was in NH summer so NH summer got more insolation (~500 W/m2 at 65°N vs ~470 today)
+
+**How do we get the total orbital insolation signal:**  
+The 3 cycles have different timescales so we take the sum of all the waves
+
+**What is Milankovitch theory used for:**  
+Explaining glacial - interglacial cycles: orbital-scale changes in insolation (especially summer insolation at high NH latitudes) allow ice sheets to expand and retreat
+
+**Tectonic scale cooling vs orbital scale changes:**  
+Tectonic = allows ice sheets to develop (ice ages)  
+Orbital = allows ice sheets to expand and retreat (glacial - interglacial periods)
+
+**When was the Last Glacial Maximum:**  
+21 000 yrs BP
+
+**When do millennial timescale events occur:**  
+Within glacial or interglacial periods (abrupt events)
+
+**What causes millennial timescale events:**  
+Internal feedbacks that amplify slow solar changes (ice sheet dynamics and ocean circulation)
+
+**What are Heinrich events:**  
+Massive iceberg discharges that leave thick debris layers in North Atlantic sediments
+
+**How do Heinrich events cool the climate:**  
+The freshwater input slows the ocean circulation (AMOC), causing temporary cooling
+
+**Name 2 Heinrich events:**  
+\- Younger Dryas (Heinrich event 0)  
+\- Oldest Dryas (Heinrich event 1)
+
+**What are Dansgaard-Oeschger events:**  
+Abrupt events characterized by Greenland warming several degrees within a few decades (the warm counterpart of Heinrich events)
+
+**How were D-O events detected:**  
+δ18O measurements in the North Greenland Ice Core (NGRIP)
+
+**D-O events have a ... impact:**  
+Global
+
+**Millennial variability is probably linked to:**  
+Ice sheet dynamics and ocean circulation (bipolar seesaw)
+
+**What is the size of historical timescale climate changes:**  
+Small changes (<1°C) within glacial or interglacial periods
+
+**What are the 3 drivers of historical timescale climate change:**  
+\- Changes in solar activity  
+\- Internal forcing (ex volcanic eruptions)  
+\- Anthropogenic forcing
+
+**Name the 3 periods shown on the hockey stick graph:**  
+\- Medieval Climate Anomaly  
+\- Little Ice Age  
+\- 20th century warming
+
+**What is an example of the Little Ice Age:**  
+London frost fairs on the frozen Thames
+
+## Lecture 8.2:
+
+### Paleoclimate Archives
+
+**Name the most important paleoclimate archives and what they are proxies for:**  
+\- Ice cores: temp, precip, GHG, volcanic eruptions, pollution events  
+\- Cave deposits: precip changes  
+\- Corals / ocean bugs / algae (marine sediment cores): temp  
+\- Pollen records: vegetation and precip changes  
+\- Tree rings: temp and precip during growing season  
+\- Fossil leaves: temp and CO2
+
+**What are the 3 stable isotopes of oxygen and their abundance:**  
+\- 16O = 99.76%  
+\- 17O = 0.04%  
+\- 18O = 0.20%
+
+**Which oxygen isotope is heavy and which is light:**  
+18O heavy  
+16O light
+
+**How does Rayleigh distillation work:**  
+Light isotopes are concentrated in the atmosphere by evaporation (easier to evaporate a light molecule). Rain concentrates the light isotopes even more in the atmosphere since heavy isotopes precipitate preferentially
+
+**What is fractionation:**  
+The process of separating light isotopes from heavier isotopes
+
+**The lower the evaporation temp the ... the fractionation:**  
+Greater
+
+**What are the 3 fundamental controls on the isotopic composition of precip:**  
+\- Temperature  
+\- Amount of precip  
+\- Distance from the source
+
+**How do cave deposits record precip:**  
+Changes in oxygen isotope composition: more rain = lighter isotopes
+
+**How do marine sediment cores record temp:**  
+Changes in the isotopic composition of shells when they form (ex foraminifera)
+
+**When is the foraminifera temp reconstruction valid and why:**  
+Only before the formation of ice sheets, after that light isotopes get stored in the ice which also changes the ocean δ18O
+
+**How do pollen records show precip changes:**  
+Vegetation changes reflect precip changes
+
+**What 2 other marine core records were shown for African climate:**  
+\- Leaf wax records  
+\- Terrigenous flux (dust) records
+
+**What is the famous Antarctic ice core:**  
+EPICA
+
+**What are the 2 communities in paleoclimate research:**  
+Proxy community and modelling community
+
+**Standard paleo simulation conditions are defined within:**  
+Model intercomparison projects (PMIP)
+
+**What are 3 uses of paleoclimate modeling:**  
+\- Understand model biases  
+\- Understand paleo reconstructions  
+\- Understand past climate changes (variability and drivers)
+
+**What is PI and MH:**  
+PI = Pre-Industrial (1750 AD)  
+MH = Mid-Holocene (6 kyr BP)
+
+**What was the Green Sahara Period:**  
+During the Mid-Holocene the Sahara was vegetated because the West African Monsoon extended much further north
+
+**What caused the Green Sahara:**  
+Orbital forcing (more NH summer insolation) strengthened the monsoon, amplified by vegetation and reduced dust feedbacks
+
+**What was the bias in CMIP/PMIP Green Sahara simulations:**  
+Models with only orbital forcing (desert Sahara) can't reproduce the northward monsoon extent shown by proxies
+
+**How far north did the monsoon extend in each simulation (PI, MH, MHGS, MHGS+RD):**  
+PI = 14.0°N  
+MH = 16.3°N  
+MH + Green Sahara = 26.4°N (~1000 km shift)  
+MH + Green Sahara + Reduced Dust = 30.8°N
+
+**Adding vegetation and reduced dust to the MH simulation gives:**  
+Better agreement with paleo reconstructions
+
+**Can global warming lead to a greening of the Sahara:**  
+Monsoon could strengthen with warming but the Green Sahara was driven by orbital (seasonal insolation) forcing and vegetation/dust feedbacks, not just global warming, so it's not the same mechanism
+
+**Why did Norwegian core proxies disagree about Mid-Holocene temps:**  
+Phytoplankton (coccoliths, diatoms) show a warmer MH while zooplankton (foraminifera, radiolaria) show a cooler MH because they live at different depths/seasons and record different seasonal temps
+
+**What did models show about the Norwegian Sea in the MH:**  
+Summer surface was warmer but deeper water was cooler, so proxies at different depths recorded different trends
+
+**What is the driver of past climate variability during the LGM studied by separating:**  
+GHG forcing (LGMghg) and ice sheet topography (LGMtopo)
+
+## Lecture 8.3:
+
+### Earth's Climate History
+
+**Uncertainties on Earth's climate get ... as we go back in time:**  
+Bigger
+
+**What is the Faint Young Sun Paradox:**  
+4 billion years ago solar irradiance was ~25-30% lower than today but Earth was not completely covered in ice
+
+**What is the main hypothesis to explain the Faint Young Sun Paradox:**  
+A much stronger greenhouse effect from much higher CO2 (~250x today?) and CH4
+
+**What does a 3.9 billion year old sedimentary rock from Greenland tell us:**  
+There was liquid water so Earth wasn't frozen
+
+**When did photosynthesis cause a big increase in atmospheric O2 and what might it have caused:**  
+2.2 to 2.4 billion years ago  
+Possibly a glaciation
+
+**When did Snowball Earth occur:**  
+~600-750 million years ago (2 events between 717 and 635 Myr)
+
+**What supercontinent broke up before Snowball Earth:**  
+Rodinia (1.1 billion to 750 Myr ago)
+
+**What 2 pieces of evidence support Snowball Earth:**  
+\- Glacial debris in regions that were likely tropical 600-700 Myr ago  
+\- Strong drop in δ13C of sediments, from a drop in biological productivity due to cold temps and ice covered oceans
+
+**What are the stages leading into Snowball Earth:**  
+1\. Rodinia breaks up, mostly tropical land and large igneous provinces: more precip removes CO2 and erodes rock faster, land has higher albedo than ocean  
+2\. Big sulfur rich volcanic eruptions, temp drops a lot, no effective weathering negative feedback due to continent position, most organisms die  
+3\. Mean temp drops to -50°C, sea ice up to 1 km thick, ice-albedo feedback keeps cooling
+
+**Why doesn't Earth stay a Snowball forever:**  
+The carbon cycle stops (no weathering) so volcanic CO2 accumulates in the atmosphere
+
+**What are the stages of the Snowball exit (Hothouse aftermath):**  
+1\. CO2 rises, greenhouse warming  
+2\. Sea ice melts, albedo drops, more heat absorbed  
+3\. Tropical water evaporates, water vapour adds to greenhouse effect, surface temp reaches 40°C  
+4\. Carbonic acid rain erodes rocks as glaciers retreat, new life forms emerge with high genetic diversity
+
+**What is the equation for long term CO2 changes:**  
+∂[CO2]/∂t = Volc(t) - (Weath(t) + Org(t))  
+Volc = volcanic / metamorphic outgassing  
+Weath = silicate weathering and carbonate sedimentation  
+Org = long term burial of organic matter
+
+**On million year timescales, carbon cycle and climate are:**  
+Strongly linked
+
+**What has happened to temp over the last 65 Myr:**  
+Gradual cooling, a transition from greenhouse to icehouse climate
+
+**What was the PETM and what happened:**  
+Paleocene Eocene Thermal Maximum (55 Myr ago)  
+Global temp rose more than 5°C in ~10 000 years (possibly from a methane burp)
+
+**What evidence shows a warm Arctic ~60 Myr ago:**  
+\- Breadfruit trees above the Arctic circle in Canada  
+\- Fossil forests on Ellesmere and Axel Heiberg (~80°N) with 35 m sequoias
+
+**What are the possible causes of Cenozoic glaciation (3):**  
+\- External (sun) - unlikely  
+\- Plate tectonics - direct effect on climate and ice sheets (albedo)  
+\- CO2 - indirect effect of plate tectonics
+
+**What are tectonic scale cooling mechanisms during the Cenozoic:**  
+\- Less volcanic CO2  
+\- More weathering  
+\- More ocean heat transport  
+\- Tectonic changes (Atlantic widened, Pacific shrank, India and Australia separated from Antarctica, India collided with Eurasia, ocean gateways opened and closed)
+
+**How does the BLAG hypothesis explain Cenozoic climate:**  
+55-15 Mya spreading decreased = cooling (consistent)  
+15 Mya to present spreading increased = should warm (inconsistent)  
+So it can't explain the cooling alone
+
+**What 3 criteria must the uplift weathering hypothesis meet:**  
+\- High altitude terrain must be exceptionally large today  
+\- It must cause unusual rock fragmentation  
+\- Fragmentation and exposure must enhance chemical weathering
+
+**What supports the uplift weathering hypothesis:**  
+10 fold increase of sediment to the Indian Ocean from steep Himalayan terrain and the powerful South Asian monsoon (Tibetan-Himalayan complex)
+
+**BLAG or uplift weathering:**  
+No proof of either, maybe a combination (Himalayan uplift balancing increased CO2 from spreading). Both control climate via CO2 so the CO2 record is the test
+
+**When did the Isthmus of Panama close and what followed:**  
+Complete closure ~4 Mya  
+North America glaciation 2.7 Mya
+
+**How could Panama closure have triggered ice sheet growth:**  
+Stopped westward flow of warm salty water, redirecting it into the Gulf Stream. Saltier northward flow slowed sea ice formation and less sea ice made more moisture available on land for ice sheets
+
+**What is the counter argument to Panama closure causing glaciation:**  
+Warmer N Atlantic would also increase summer melting of snow and ice
+
+**The gateway debate centers around the role of:**  
+Latent heat (a warmer ocean releases more latent heat / moisture for ice sheet growth)
+
+**What are the causes of the global cooling trend over the last 55 Myr (4):**  
+\- Decrease in ocean floor spreading rate  
+\- Uplift weathering  
+\- Ocean heat transport through gateways  
+\- Ice-albedo feedbacks
+
+**Does the polar position hypothesis explain all glaciations:**  
+No, it works for some periods but there were times with continents at the poles and no ice sheets (and vice versa), so it isn't enough alone
