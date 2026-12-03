@@ -139,8 +139,7 @@ Hotter object = emits shorter wavelength
 **An albedo of 0.3 means what:**  
 30% is reflected
 
-**This equation is the simplest form to find earth surface temperature,**  
-**Why is it that energy IN is multiplied by πR2 while energy OUT is multiplied by 4πR2:**  
+**This equation is the simplest form to find earth surface temperature, Why is it that energy IN is multiplied by πR2 while energy OUT is multiplied by 4πR2:**  
 πR2 cause sun energy only hits cross section of earth (area of circle)  
 4πR2 cause earth radiates out in all directions as a sphere (area of sphere)
 
@@ -172,8 +171,7 @@ what surface temp do we get and why is it so wrong:**
 +30 we assumed black body —> we did not consider emissivity for earth and the atmosphere  
 (earth and atmo does not emit like a blackbody meaning less energy in the system)
 
-**In the 1 atmospheric layer problem,**  
-**energy out of TOA and energy escaping from surface equals:**  
+**In the 1 atmospheric layer problem, energy out of TOA and energy escaping from surface equals:**  
 TOA = Stephan Boltzam  
 ε\* σ\* T atmosphere ^4  
 Surface = Stephan Boltzam with 1-ε  
