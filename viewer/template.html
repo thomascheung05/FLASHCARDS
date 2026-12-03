@@ -313,6 +313,15 @@
       seen.set(c.question, n);
       c.id = sha1Hex(c.question + "|" + n).slice(0, 12);
     });
+    // Number each card within its own lecture (per class): "Card 5 of 30".
+    const counts = new Map();
+    all.forEach(function (c) {
+      const key = c.course + "|" + c.lecture;
+      const n = (counts.get(key) || 0) + 1;
+      counts.set(key, n);
+      c.num = n;
+    });
+    all.forEach(function (c) { c.of = counts.get(c.course + "|" + c.lecture); });
     return all;
   }
 
@@ -322,8 +331,6 @@
   cards.forEach(function (c) { if (courses.indexOf(c.course) === -1) courses.push(c.course); });
   let course = "";        // the course tab that is open
   let order = [];         // cards currently in play, in display order
-  let numberOf = new Map(); // card id -> its number within the lecture filter
-  let deckSize = 0;       // how many cards the lecture filter contains
   let index = 0;          // position within `order`
   let flipped = false;    // showing the answer side?
   const seen = new Set(); // ids of cards shown since the page loaded (resets on refresh)
@@ -438,15 +445,10 @@
   }
 
   // ---------- deck in play ----------
-  // Numbers come from the lecture filter alone, so they restart in each
-  // lecture and run 1..N across all cards. Marked-only and shuffle don't
-  // change the numbers.
   function rebuildOrder(keepId, fallbackIndex) {
     const lec = el.lecture.value;
     const inCourse = courseCards();
     const inLecture = lec === "" ? inCourse : inCourse.filter(function (c) { return c.lecture === lec; });
-    numberOf = new Map(inLecture.map(function (c, i) { return [c.id, i + 1]; }));
-    deckSize = inLecture.length;
 
     let list = inLecture.slice();
     if (el.markedOnly.checked) list = list.filter(function (c) { return marks.has(c.id); });
@@ -531,7 +533,7 @@
     el.markBtn.textContent = isMarked ? "★ Marked (unmark)" : "★ Mark as difficult";
     el.markBtn.classList.toggle("marked", isMarked);
 
-    const number = "Card " + numberOf.get(card.id) + " of " + deckSize;
+    const number = "Card " + card.num + " of " + card.of;
     el.meta.textContent = [number, card.lecture, card.topic].filter(Boolean).join(" · ");
     el.flip.textContent = flipped ? "Show question" : "Show answer";
 
