@@ -31,6 +31,10 @@ When the parcel of air is warmer than the surrounding atmosphere
 **What happens to water in the air after the dew point is reached:**  
 Condensation
 
+**Why does temperature decrease with height in the troposphere and mesophere:**
+The layer below it is heater (Surface/Stratosphere)
+As we increase in heigth pressure decreases therefore there is less heat per unit area
+
 **Why does temperature increase with height in the stratosphere:**  
 Ozone absorbs UV
 
