@@ -2277,14 +2277,6 @@ London frost fairs on the frozen Thames
 
 ### Paleoclimate Archives
 
-**Name the most important paleoclimate archives and what they are proxies for:**  
-\- Ice cores: temp, precip, GHG, volcanic eruptions, pollution events  
-\- Cave deposits: precip changes  
-\- Corals / ocean bugs / algae (marine sediment cores): temp  
-\- Pollen records: vegetation and precip changes  
-\- Tree rings: temp and precip during growing season  
-\- Fossil leaves: temp and CO2
-
 **What are the 3 stable isotopes of oxygen and their abundance:**  
 \- 16O = 99.76%  
 \- 17O = 0.04%  
@@ -2294,19 +2286,35 @@ London frost fairs on the frozen Thames
 18O heavy  
 16O light
 
+**How do you calculate Delta O18:**
+(((O18/O16)sample / (O18/016)standard) - 1) * 100
+
+**By definition of the  Delta O18 what is today Delta O18:**
+0,
+Today is the standard so 1/1-1*100 = 0
+
 **How does Rayleigh distillation work:**  
-Light isotopes are concentrated in the atmosphere by evaporation (easier to evaporate a light molecule). Rain concentrates the light isotopes even more in the atmosphere since heavy isotopes precipitate preferentially
+Light isotopes are concentrated in the atmosphere by evaporation (easier to evaporate a light molecule). Rain concentrates the light isotopes even more in the atmosphere since heavy isotopes precipitate first
+
+**When there is a lot of O16 is the fraction high or low:**
+More O16 ratio gets closer to 0
 
 **What is fractionation:**  
 The process of separating light isotopes from heavier isotopes
 
-**The lower the evaporation temp the ... the fractionation:**  
-Greater
+**What are the 3 main effects on Delta O18:**
+\- Rain
+\- Temperature
+\- Distance travelled
 
-**What are the 3 fundamental controls on the isotopic composition of precip:**  
-\- Temperature  
-\- Amount of precip  
-\- Distance from the source
+**How can fractionation of oxygen isotopes tell us about temperature / precip:**
+The colder it gets / the more precpip there is the higher concentration of O16 compared to O18
+
+**After it rains / when temp decreases / when more O16 is fractionated what happens to Delta O18:**
+Decreases
+
+**Why do ice core Delta O18 overestimate the cooling in the younger dryas:**
+Less sea ice so more winter precip so more fractionation 
 
 **How do cave deposits record precip:**  
 Changes in oxygen isotope composition: more rain = lighter isotopes
@@ -2314,21 +2322,23 @@ Changes in oxygen isotope composition: more rain = lighter isotopes
 **How do marine sediment cores record temp:**  
 Changes in the isotopic composition of shells when they form (ex foraminifera)
 
-**When is the foraminifera temp reconstruction valid and why:**  
-Only before the formation of ice sheets, after that light isotopes get stored in the ice which also changes the ocean δ18O
-
 **How do pollen records show precip changes:**  
 Vegetation changes reflect precip changes
 
-**What 2 other marine core records were shown for African climate:**  
-\- Leaf wax records  
-\- Terrigenous flux (dust) records
+**Tree rings are proxys for:**
+\- Temperature
+\- Precipitation
 
-**What is the famous Antarctic ice core:**  
-EPICA
+**How can fossil leaves indicate past CO2:**
+Stomata size
 
-**What are the 2 communities in paleoclimate research:**  
-Proxy community and modelling community
+**How can fossil leaves indicate past temperature:**
+Leaf shape
+More jagged = more cold 
+
+**Why does the antartica ice core go further back in time:**
+There is less precip so less accumulation
+But layers are very thin
 
 **Standard paleo simulation conditions are defined within:**  
 Model intercomparison projects (PMIP)
@@ -2351,12 +2361,6 @@ Orbital forcing (more NH summer insolation) strengthened the monsoon, amplified 
 **What was the bias in CMIP/PMIP Green Sahara simulations:**  
 Models with only orbital forcing (desert Sahara) can't reproduce the northward monsoon extent shown by proxies
 
-**How far north did the monsoon extend in each simulation (PI, MH, MHGS, MHGS+RD):**  
-PI = 14.0°N  
-MH = 16.3°N  
-MH + Green Sahara = 26.4°N (~1000 km shift)  
-MH + Green Sahara + Reduced Dust = 30.8°N
-
 **Adding vegetation and reduced dust to the MH simulation gives:**  
 Better agreement with paleo reconstructions
 
@@ -2364,7 +2368,7 @@ Better agreement with paleo reconstructions
 Monsoon could strengthen with warming but the Green Sahara was driven by orbital (seasonal insolation) forcing and vegetation/dust feedbacks, not just global warming, so it's not the same mechanism
 
 **Why did Norwegian core proxies disagree about Mid-Holocene temps:**  
-Phytoplankton (coccoliths, diatoms) show a warmer MH while zooplankton (foraminifera, radiolaria) show a cooler MH because they live at different depths/seasons and record different seasonal temps
+Phytoplankton (coccoliths, diatoms) show a warmer MH while zooplankton (foraminifera, radiolaria) show a cooler MH because zooplankton lives deeper so its showing winter temp while phytoplankton at surface shows summer temp
 
 **What did models show about the Norwegian Sea in the MH:**  
 Summer surface was warmer but deeper water was cooler, so proxies at different depths recorded different trends
