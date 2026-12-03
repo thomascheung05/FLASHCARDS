@@ -2390,7 +2390,7 @@ Bigger
 A much stronger greenhouse effect from much higher CO2 (~250x today?) and CH4
 
 **What does a 3.9 billion year old sedimentary rock from Greenland tell us:**  
-There was liquid water so Earth wasn't frozen
+There was liquid water 3.9 billion years ago so Earth wasn't frozen
 
 **When did photosynthesis cause a big increase in atmospheric O2 and what might it have caused:**  
 2.2 to 2.4 billion years ago  
