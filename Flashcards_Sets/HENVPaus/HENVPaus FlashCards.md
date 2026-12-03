@@ -167,8 +167,8 @@ It absorbs energy in the atmospheric window
 **Without GHG effect what is earth temp:**  
 -18
 
-**If we consider the atmosphere as a 1 layer blackbody, transparent to sunlight but opaque to IR,**  
-**what surface temp do we get and why is it so wrong:**  
+**If we consider the atmosphere as a 1 layer blackbody, transparent to sunlight but opaque to IR,
+what surface temp do we get and why is it so wrong:**  
 +30 we assumed black body —> we did not consider emissivity for earth and the atmosphere  
 (earth and atmo does not emit like a blackbody meaning less energy in the system)
 
