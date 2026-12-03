@@ -1,20 +1,25 @@
 # flashcards
 ## Flashcard viewer
 
-Each course lives in its own folder, with its `.md` file(s) and its images sitting right beside them:
+All flashcard sets live in `Flashcards_Sets/`, with one folder per class. Each set is a `.md` file
+with its images sitting right beside it. A set can also be its own subfolder inside the class folder:
 
-    HENVPaus/
-        HENVPaus FlashCards.md
-        p02_001.png
-    Another Course/
-        Another Course.md
-        diagram.png
+    Flashcards_Sets/
+        HENVPaus/
+            HENVPaus FlashCards.md
+            p02_001.png
+        Another Class/
+            Lecture 1/
+                cards.md
+                diagram.png
 
-Every folder that contains a `.md` file becomes a course tab at the top of the site.
+**To add a set, drag it into its class folder** (or a new class folder) and push. The build finds it
+on its own. Every class folder that contains a `.md` file becomes a tab at the top of the site.
+Folders whose names start with `.` or `_` are ignored.
 Each `**Question:**` line starts a card, and the lines under it are the answer.
 Images on their own line (`![](p02_001.png)`) appear on the answer side of the card above them.
-Copy an image into the course folder and reference it by its file name; no subfolder is needed.
-The site remembers the last course you opened on this device.
+Put an image in the same folder as the `.md` file and reference it by its file name.
+The site remembers the last class you opened on this device.
 
 Build locally:
 

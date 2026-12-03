@@ -162,6 +162,7 @@
 <header>
   <h1>Flashcards</h1>
   <div class="header-right">
+    <span class="progress" id="seen" title="Cards you've looked at in this deck since the page loaded"></span>
     <span class="progress" id="progress"></span>
     <button id="themeBtn" aria-label="Switch between light and dark mode"></button>
   </div>
@@ -302,7 +303,9 @@
   function buildCards(srcs) {
     const all = [];
     srcs.forEach(function (s) {
-      parseSource(s.file, s.text).forEach(function (c) { c.course = s.course; all.push(c); });
+      parseSource(s.file, s.text).forEach(function (c) {
+        c.course = s.course; c.dir = s.dir || ""; all.push(c);
+      });
     });
     const seen = new Map();
     all.forEach(function (c) {
@@ -323,6 +326,7 @@
   let deckSize = 0;       // how many cards the lecture filter contains
   let index = 0;          // position within `order`
   let flipped = false;    // showing the answer side?
+  const seen = new Set(); // ids of cards shown since the page loaded (resets on refresh)
 
   // ---------- storage (can be unavailable in private windows) ----------
   function loadMarks() {
@@ -349,6 +353,7 @@
     faceText: document.getElementById("faceText"),
     hint: document.getElementById("hint"),
     progress: document.getElementById("progress"),
+    seen: document.getElementById("seen"),
     markBtn: document.getElementById("markBtn"),
     prev: document.getElementById("prev"),
     next: document.getElementById("next"),
@@ -396,11 +401,12 @@
 
   function currentCard() { return order[index] || null; }
 
-  // Images sit in their course folder, so the page resolves them there.
-  // Absolute URLs and data: URIs are used as they are.
+  // Images sit beside their .md file (class folder, plus any subfolder),
+  // so the page resolves them there. Absolute URLs and data: URIs are used as they are.
   function imageUrl(card, src) {
     if (/^(https?:|data:|\/)/i.test(src)) return src;
-    return encodeURIComponent(card.course) + "/" + src;
+    const base = [card.course].concat(card.dir ? card.dir.split("/") : []);
+    return base.map(encodeURIComponent).join("/") + "/" + src;
   }
 
   function courseCards() {
@@ -495,6 +501,10 @@
 
   // ---------- rendering ----------
   function render() {
+    if (order.length) seen.add(currentCard().id);
+    const seenInDeck = order.filter(function (c) { return seen.has(c.id); }).length;
+    el.seen.textContent = order.length ? "✓ " + seenInDeck + " / " + order.length + " done" : "";
+
     el.progress.textContent = order.length
       ? (index + 1) + " / " + order.length + " · ★ " + marks.size + " marked"
       : "★ " + marks.size + " marked";
