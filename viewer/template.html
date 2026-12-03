@@ -507,7 +507,9 @@
     const seenInDeck = order.filter(function (c) { return seen.has(c.id); }).length;
     el.seen.textContent = order.length ? "✓ " + seenInDeck + " / " + order.length + " done" : "";
 
-    el.progress.textContent = order.length
+    // In shuffle mode the position in the shuffled deck means nothing, so
+    // only the "done" counter and the card's place in its set are shown.
+    el.progress.textContent = order.length && !el.shuffle.checked
       ? (index + 1) + " / " + order.length + " · ★ " + marks.size + " marked"
       : "★ " + marks.size + " marked";
 
@@ -534,7 +536,7 @@
     el.markBtn.classList.toggle("marked", isMarked);
 
     const number = "Card " + card.num + " of " + card.of;
-    el.meta.textContent = [number, card.lecture, card.topic].filter(Boolean).join(" · ");
+    el.meta.textContent = [card.lecture || "Unsorted", number, card.topic].filter(Boolean).join(" · ");
     el.flip.textContent = flipped ? "Show question" : "Show answer";
 
     el.faceText.textContent = "";
