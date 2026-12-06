@@ -2281,6 +2281,7 @@ London frost fairs on the frozen Thames
 
 **How do you calculate Delta O18:**
 (((O18/O16)sample / (O18/016)standard) - 1) * 100
+![](image-15.png)
 
 **By definition of the  Delta O18 what is today Delta O18:**
 0
@@ -2300,8 +2301,8 @@ The process of separating light isotopes from heavier isotopes
 \- Temperature
 \- Distance travelled
 
-**How do you minimize Delta O18 /s maximize fractionation:**
-\- Be wold
+**How do you minimize Delta O18 / maximize fractionation:**
+\- Be cold
 \- Rain a lot
 \- Travel far distance 
 
