@@ -2107,11 +2107,6 @@ Managing risks by reducing vulnerability and exposure
 
 ### Paleoclimate
 
-**What does paleoclimate mean (etymology):**  
-Palaiò (paleo) = ancient  
-Klima (klino) = inclination / tilt  
-So climate of the past
-
 **What are the 4 timescales of climate variability and their range:**  
 \- Tectonic (millions to billions of yrs, 10^6 - 10^9)  
 \- Orbital (tens to hundreds of thousands of yrs, 10^4 - 10^5)  
@@ -2158,6 +2153,7 @@ Atmosphere
 Solid Earth
 
 **What is the BLAG hypothesis:**  
+More seafloor spreading = More warming
 CO2 is controlled by volcanoes. Faster sea floor spreading = more volcanic activity and subduction = more CO2 outgassing = warmer climate
 
 **How much faster was global mean spreading 100 Myr ago:**  
@@ -2203,14 +2199,16 @@ How elliptical Earth's orbit around the sun is
 **For ice sheets to grow do we care more about cold winters or cold summers and why:**  
 Cold summers, so the snow doesn't melt. Winters can't be too cold or else there is no precipitation
 
-**What eccentricity and orbital position favours ice sheet growth:**  
+**What eccentricity and orbital position combo favours ice sheet growth:**  
 Strong ellipse (high eccentricity) where the NH is far from the sun during summer
 
 **What tilt favours a glacial period and why:**  
 Small tilt, because it gives less hot summers at high latitudes
 
-**What does tilt control:**  
-The seasonal contrast and the latitudinal distribution of insolation (with a 90° tilt the poles would get more annual insolation than the equator)
+**What does tilt control (2):**  
+\- The seasonal contrast and 
+\- The latitudinal distribution of insolation 
+(with a 90° tilt the poles would get more annual insolation than the equator)
 
 **What is precession:**  
 Change in the position of the perihelion (when Earth is closest to the sun) relative to the seasons
@@ -2227,9 +2225,6 @@ Explaining glacial - interglacial cycles: orbital-scale changes in insolation (e
 **Tectonic scale cooling vs orbital scale changes:**  
 Tectonic = allows ice sheets to develop (ice ages)  
 Orbital = allows ice sheets to expand and retreat (glacial - interglacial periods)
-
-**When was the Last Glacial Maximum:**  
-21 000 yrs BP
 
 **When do millennial timescale events occur:**  
 Within glacial or interglacial periods (abrupt events)
@@ -2256,7 +2251,7 @@ Abrupt events characterized by Greenland warming several degrees within a few de
 **D-O events have a ... impact:**  
 Global
 
-**Millennial variability is probably linked to:**  
+**Millennial variability is probably linked to (2):**  
 Ice sheet dynamics and ocean circulation (bipolar seesaw)
 
 **What is the size of historical timescale climate changes:**  
@@ -2284,10 +2279,6 @@ London frost fairs on the frozen Thames
 \- 17O = 0.04%  
 \- 18O = 0.20%
 
-**Which oxygen isotope is heavy and which is light:**  
-18O heavy  
-16O light
-
 **How do you calculate Delta O18:**
 (((O18/O16)sample / (O18/016)standard) - 1) * 100
 
@@ -2304,10 +2295,15 @@ More O16 ratio gets closer to 0
 **What is fractionation:**  
 The process of separating light isotopes from heavier isotopes
 
-**What are the 3 main effects on Delta O18:**
+**What are the 3 main effects on fractionation:**
 \- Rain
 \- Temperature
 \- Distance travelled
+
+**How do you minimize Delta O18 /s maximize fractionation:**
+\- Be wold
+\- Rain a lot
+\- Travel far distance 
 
 **How can fractionation of oxygen isotopes tell us about temperature / precip:**
 The colder it gets / the more precpip there is the higher concentration of O16 compared to O18
