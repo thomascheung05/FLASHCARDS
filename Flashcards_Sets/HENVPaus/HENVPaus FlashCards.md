@@ -170,8 +170,7 @@ It absorbs energy in the atmospheric window
 **Without GHG effect what is earth temp:**  
 -18
 
-**If we consider the atmosphere as a 1 layer blackbody, transparent to sunlight but opaque to IR,
-what surface temp do we get and why is it so wrong:**  
+**If we consider the atmosphere as a 1 layer blackbody, transparent to sunlight but opaque to IR, what surface temp do we get and why is it so wrong:**  
 +30 we assumed black body —> we did not consider emissivity for earth and the atmosphere  
 (earth and atmo does not emit like a blackbody meaning less energy in the system)
 
@@ -219,8 +218,7 @@ More GHG effect
 **What is OLR:**  
 Outgoing Longwave Radiation
 
-**What are the 3 inputs to OLR in a 2 atmospheric layer system**  
-**and how do you calculate each:**  
+**What are the 3 inputs to OLR in a 2 atmospheric layer system and how do you calculate each:**  
 \- Energy radiated from the top of the atmosphere (layer 2)  
 εσT₂⁴  
 \- Energy from L1 that makes it through L2  
@@ -609,7 +607,6 @@ Waves that form in the ocean depths at density boundary layers
 
 **What can initiate internal waves (2):**  
 \- Tides
-
 \- Wind
 
 **How do internal waves creates mixing driven upwelling:**  
@@ -652,15 +649,15 @@ Walker
 **When is the ENSO the strongest:**  
 December
 
-**What is the ocean thermostat mechanism (5 steps):**  
+**What is the walker ocean thermostat mechanism (5 steps):**  
 \- Atmosphere gets uniform cooling (like an aerosol cloud)  
-\- In warm pool there is almost no upwelling so it cools more than the east side (east side much more stable due to upwelling  
+\- In warm pool there is almost no upwelling so it cools more than the east side (east side much more stable due to upwelling)  
 \- Reduces the E-W temperature gradient  
 \- E-W trade winds weaken
 
 \- El nino like condos
 
-**How does the ocean thermostat mechanism related to the GHG effect:**  
+**How does the walker ocean thermostat mechanism related to the GHG effect:**  
 The opposite effect occurs  
 East warms more than west  
 More trade winds  
@@ -1027,7 +1024,7 @@ Something that causes desiquilibrium
 **What is a feedback:**  
 When outputs are re-inputed
 
-**What are the 3 types of forcings:**  
+**What are the 3 types of forcings categories:**  
 \- Instantaneous radiative forcing  
 \- Stratospherically adjusted radiative forcing  
 \- Effective radiative forcing
@@ -1128,8 +1125,7 @@ Sand
 **Why does the atmosphere heat more than the land at the tropics:**  
 High evaporation rate cools the surface and releases latent heat in the atmosphere
 
-**Dans la région tropic, le réchauffement climatique plus élevé est détecté en altitude**  
-**à cause de la chaleur sensible vrai ou faux:**  
+**Dans la région tropic, le réchauffement climatique plus élevé est détecté en altitude à cause de la chaleur sensible vrai ou faux:**  
 False, it’s because of latent heat
 
 **How is the lapse rate feedback different at the poles:**  
@@ -1161,7 +1157,7 @@ or
 
 ![](p27_056.png)
 
-**What is λin the equation above:**  
+**What is λ in the equation above λ = Delta Ftoa / Delta temp:**  
 Climate feedback parameter - Parametre retroactive climatique
 
 **How is the climate feedback parameter measured:**  
@@ -1212,12 +1208,10 @@ Around 4 W/m2
 They only account for planck feedback and not albedo/emissivity changes  
 They are leaving out important feedbacks
 
-**If we consider the ΔT from 2XCO2 to be 3 K (middle of the range)**  
-**what value for λ do we get:**  
+**If we consider the ΔT from 2XCO2 to be 3 K (middle of the range) what value for λ do we get:**  
 -1.3
 
-**Considering this λ= -1.3 value, in this scenario**  
-**what is the λfor planck feedback and non planck feedbacks:**  
+**Considering this λ= -1.3 value, in this scenario what is the λfor planck feedback and non planck feedbacks:**  
 Planck feedback λ= -3.3 (known)  
 Non Planck feedbacks λ= +2 (calculated from λ= sum of all λ)
 
@@ -1653,9 +1647,6 @@ high confidence
 **What is the concentration of N20 in 2019:**  
 332.1 ppb
 
-**What was the substitute for CFC:**  
-HCFC
-
 **What is the bio physical effect of land use change:**  
 Deforestation and Agriculture increase albedo
 
@@ -1731,7 +1722,7 @@ increased with a medium confidence
 **The number of extra tropical cyclones has ... in the NH and SH:**  
 probably increased
 
-**How has the Hadley cell changed since 1980:**  
+**How has the Hadley cell changed since 1980 (2):**  
 Widened and strengthened
 
 **How is the change in arctic and antarctic sea ice different:**  
@@ -1895,7 +1886,7 @@ not enough ground water / water in rivers
 **Normally a ... drought will lead to a ... drought:**
 A meteorological drought will lead to a hydrological drought 
 
-**When are we in an Wagriculture aagriculture and ecological drought:**  
+**When are we in an agriculture and ecological drought:**  
 When plants are water stressed
 
 **Climate change increasing drought is at what confidence level:**  
@@ -2222,7 +2213,7 @@ The 3 cycles have different timescales so we take the sum of all the waves
 **What is Milankovitch theory used for:**  
 Explaining glacial - interglacial cycles: orbital-scale changes in insolation (especially summer insolation at high NH latitudes) allow ice sheets to expand and retreat
 
-**Tectonic scale cooling vs orbital scale changes:**  
+**How do tectonic vs orbital scale changes affect glacication:**  
 Tectonic = allows ice sheets to develop (ice ages)  
 Orbital = allows ice sheets to expand and retreat (glacial - interglacial periods)
 
@@ -2241,18 +2232,29 @@ The freshwater input slows the ocean circulation (AMOC), causing temporary cooli
 **Name 2 Heinrich events:**  
 \- Younger Dryas (Heinrich event 0)  
 \- Oldest Dryas (Heinrich event 1)
+![](image-18.png)
 
 **What are Dansgaard-Oeschger events:**  
 Abrupt events characterized by Greenland warming several degrees within a few decades (the warm counterpart of Heinrich events)
+![](image-19.png)
 
 **How were D-O events detected:**  
 δ18O measurements in the North Greenland Ice Core (NGRIP)
+
+**When was the las D-O event:**
+Right before the younger dryas
+(before this right before older drays)
 
 **D-O events have a ... impact:**  
 Global
 
 **Millennial variability is probably linked to (2):**  
 Ice sheet dynamics and ocean circulation (bipolar seesaw)
+
+**What is the bipolar seasaw:**
+During last ice age 
+Phenomena where Greenland warms while Antartica Cools and vice versa
+Because of AMOC strenghthening and weakening (moves more/less warm water north and cold water south) 
 
 **What is the size of historical timescale climate changes:**  
 Small changes (<1°C) within glacial or interglacial periods
@@ -2266,9 +2268,6 @@ Small changes (<1°C) within glacial or interglacial periods
 \- Medieval Climate Anomaly  
 \- Little Ice Age  
 \- 20th century warming
-
-**What is an example of the Little Ice Age:**  
-London frost fairs on the frozen Thames
 
 ## Lecture 8.2:
 
@@ -2301,16 +2300,13 @@ The process of separating light isotopes from heavier isotopes
 \- Temperature
 \- Distance travelled
 
-**How do you minimize Delta O18 / maximize fractionation:**
+**How do you minimize Delta O18 / maximize fractionation (3):**
 \- Be cold
 \- Rain a lot
 \- Travel far distance 
 
 **How can fractionation of oxygen isotopes tell us about temperature / precip:**
 The colder it gets / the more precpip there is the higher concentration of O16 compared to O18
-
-**After it rains / when temp decreases / when more O16 is fractionated what happens to Delta O18:**
-Decreases
 
 **Why do ice core Delta O18 overestimate the cooling in the younger dryas:**
 Less sea ice so more winter precip so more fractionation 
@@ -2324,16 +2320,13 @@ Changes in the isotopic composition of shells when they form (ex foraminifera)
 **How do pollen records show precip changes:**  
 Vegetation changes reflect precip changes
 
-**Tree rings are proxys for:**
-\- Temperature
-\- Precipitation
-
 **How can fossil leaves indicate past CO2:**
 Stomata size
 
 **How can fossil leaves indicate past temperature:**
 Leaf shape
 More jagged = more cold 
+![](image-20.png)
 
 **Why does the antartica ice core go further back in time:**
 There is less precip so less accumulation
@@ -2353,6 +2346,8 @@ MH = Mid-Holocene (6 kyr BP)
 
 **What was the Green Sahara Period:**  
 During the Mid-Holocene the Sahara was vegetated because the West African Monsoon extended much further north
+![](image-16.png)
+![](image-17.png)
 
 **What caused the Green Sahara:**  
 Orbital forcing (more NH summer insolation) strengthened the monsoon, amplified by vegetation and reduced dust feedbacks
@@ -2361,6 +2356,11 @@ Orbital forcing (more NH summer insolation) strengthened the monsoon, amplified 
 Models with only orbital forcing
 can't reproduce the northward monsoon extent 
 caused by internal feedbacks (monsoons) shown by proxies
+
+**Besides solar forcings, what else contributed to the Green Sahara (2):**
+\- Vegetation
+\- Dust 
+Feedbacks 
 
 **Adding vegetation and reduced dust to the MH simulation gives:**  
 Better agreement with paleo reconstructions
