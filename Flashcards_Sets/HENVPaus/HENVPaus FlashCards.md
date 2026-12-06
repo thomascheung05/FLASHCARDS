@@ -2375,9 +2375,6 @@ Because zooplankton lives deeper so its showing winter temp while phytoplankton 
 **What did models show about the Norwegian Sea in the MH:**  
 Summer surface was warmer but deeper water was cooler, so proxies at different depths recorded different trends
 
-**What is the driver of past climate variability during the LGM studied by separating:**  
-GHG forcing (LGMghg) and ice sheet topography (LGMtopo)
-
 ## Lecture 8.3:
 
 ### Earth's Climate History
