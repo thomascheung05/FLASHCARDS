@@ -2283,7 +2283,7 @@ London frost fairs on the frozen Thames
 (((O18/O16)sample / (O18/016)standard) - 1) * 100
 
 **By definition of the  Delta O18 what is today Delta O18:**
-0,
+0
 Today is the standard so 1/1-1*100 = 0
 
 **How does Rayleigh distillation work:**  
@@ -2357,7 +2357,9 @@ During the Mid-Holocene the Sahara was vegetated because the West African Monsoo
 Orbital forcing (more NH summer insolation) strengthened the monsoon, amplified by vegetation and reduced dust feedbacks
 
 **What was the bias in CMIP/PMIP Green Sahara simulations:**  
-Models with only orbital forcing (desert Sahara) can't reproduce the northward monsoon extent shown by proxies
+Models with only orbital forcing
+can't reproduce the northward monsoon extent 
+caused by internal feedbacks (monsoons) shown by proxies
 
 **Adding vegetation and reduced dust to the MH simulation gives:**  
 Better agreement with paleo reconstructions
@@ -2365,8 +2367,10 @@ Better agreement with paleo reconstructions
 **Can global warming lead to a greening of the Sahara:**  
 Monsoon could strengthen with warming but the Green Sahara was driven by orbital (seasonal insolation) forcing and vegetation/dust feedbacks, not just global warming, so it's not the same mechanism
 
-**Why did Norwegian core proxies disagree about Mid-Holocene temps:**  
-Phytoplankton (coccoliths, diatoms) show a warmer MH while zooplankton (foraminifera, radiolaria) show a cooler MH because zooplankton lives deeper so its showing winter temp while phytoplankton at surface shows summer temp
+**How and Why did Norwegian core proxies disagree about Mid-Holocene temps:**  
+Phytoplankton (coccoliths, diatoms) show a warmer MH while 
+Zooplankton (foraminifera, radiolaria) show a cooler MH 
+Because zooplankton lives deeper so its showing winter temp while phytoplankton at surface shows summer temp
 
 **What did models show about the Norwegian Sea in the MH:**  
 Summer surface was warmer but deeper water was cooler, so proxies at different depths recorded different trends
