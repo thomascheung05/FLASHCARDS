@@ -200,7 +200,7 @@
   <div class="group">
     <button id="clearBtn">Clear marks</button>
   </div>
-  <span class="keys">Keys: ← → navigate · ↑ mark · ↓ flip</span>
+  <span class="keys">Keys: ← → / h l navigate · ↑ / k mark · ↓ / j flip</span>
 </footer>
 
 <div id="toast" role="status" aria-live="polite"></div>
@@ -611,19 +611,26 @@
   });
 
   // Keyboard shortcuts (ignored while a control has focus).
-  // Keyboard shortcuts (ignored while a control has focus).
-  // Up arrow marks the card, Down arrow flips it, Left/Right move between cards.
+  // Up arrow / k marks the card, Down arrow / j flips it,
+  // Left/Right or h/l move between cards.
   document.addEventListener("keydown", function (e) {
     const tag = (e.target && e.target.tagName) || "";
     if (/INPUT|SELECT|TEXTAREA/.test(tag) && e.target.type !== "checkbox") return;
     if (e.metaKey || e.ctrlKey || e.altKey) return;
     switch (e.key) {
-      case "ArrowRight": go(1); break;
-      case "ArrowLeft": go(-1); break;
+      case "ArrowRight":
+      case "l": go(1); break;
+      case "ArrowLeft":
+      case "h": go(-1); break;
       case "ArrowUp":
-      case "ArrowDown":
+      case "k":
         if (e.target === el.card || e.target === document.body) e.preventDefault();
-        if (e.key === "ArrowUp") toggleMark(); else flip();
+        toggleMark();
+        break;
+      case "ArrowDown":
+      case "j":
+        if (e.target === el.card || e.target === document.body) e.preventDefault();
+        flip();
         break;
     }
   });

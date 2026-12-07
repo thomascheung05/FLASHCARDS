@@ -2102,7 +2102,7 @@ Managing risks by reducing vulnerability and exposure
 \- Millennial (10^3 yrs)  
 \- Historical (10^0 - 10^2 yrs)
 
-**The timescale of climate variations is set by:**  
+**The timescale of climate variations is set by (2):**  
 Both the forcing and internal dynamics
 
 **How much weaker was solar luminosity early in Earth's history:**  
