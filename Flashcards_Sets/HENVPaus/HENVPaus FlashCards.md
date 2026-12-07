@@ -81,7 +81,7 @@ Civil = 0-6°
 Nautical = 6-12°  
 Astronomical 12-18°
 
-![](p02_002.png)
+![](p02_003.png)
 
 **Why is twilight longer at higher latitudes:**  
 The suns course is titled at shallow and oblique angle relative to horizon  
@@ -91,8 +91,6 @@ This mean it takes long for the sun to pass through the twilight zones
 Theoretical object that absorbs all incoming rad  
 (None passes through none reflected)  
 And re-emits the max amount of energy for its temperature
-
-![](p02_003.png)
 
 **A black body re-emits at what wavelength:**  
 All of them
@@ -181,7 +179,7 @@ Surface = Stephan Boltzam with 1-ε
 (1 - ε) \* σ\* T atmosphere ^4  
 Total = ε\* σ\* T earth ^4
 
-**In the 1 atmospheric layer problem, why is energy leaving directly from surface have the 1-εterm:**  
+**In the 1 atmospheric layer problem, why is energy leaving directly from surface have the 1-ε term:**  
 Represents the energy that is not absorbed by the atmosphere layer  
 Leftover energy that made it through the layer
 
@@ -1690,7 +1688,7 @@ Land (1.5 °C vs 0.88 °C)
 
 ![](image.png)
 
-**How has temp change in the troposphere and stratosphere:**  
+**How has climate chnage changed temp in the troposphere and stratosphere:**  
 Tropo = Warming  
 Strato = Cooling
 
