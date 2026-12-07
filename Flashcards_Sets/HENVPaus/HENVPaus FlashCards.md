@@ -2137,10 +2137,6 @@ Because we still have ice sheets (Antarctica and Greenland)
 **When did the Greenland ice sheet form:**  
 ~2.5 million years ago
 
-**Tectonics controls the amount of CO2 stored in the ... relative to the ...:**  
-Atmosphere  
-Solid Earth
-
 **What is the BLAG hypothesis:**  
 More seafloor spreading = More warming
 CO2 is controlled by volcanoes. Faster sea floor spreading = more volcanic activity and subduction = more CO2 outgassing = warmer climate
@@ -2357,6 +2353,10 @@ During the Mid-Holocene the Sahara was vegetated because the West African Monsoo
 **What caused the Green Sahara:**  
 Orbital forcing (more NH summer insolation) strengthened the monsoon, amplified by vegetation and reduced dust feedbacks
 
+**When did the Sahara Greening occur and what does this alling with:**
+11k years ago
+Milakovitch cycle precession of the helion
+
 **What was the bias in CMIP/PMIP Green Sahara simulations:**  
 Models with only orbital forcing
 can't reproduce the northward monsoon extent 
@@ -2373,13 +2373,14 @@ Better agreement with paleo reconstructions
 **Can global warming lead to a greening of the Sahara:**  
 Monsoon could strengthen with warming but the Green Sahara was driven by orbital (seasonal insolation) forcing and vegetation/dust feedbacks, not just global warming, so it's not the same mechanism
 
-**How and Why did Norwegian core proxies disagree about Mid-Holocene temps:**  
-Phytoplankton (coccoliths, diatoms) show a warmer MH while 
-Zooplankton (foraminifera, radiolaria) show a cooler MH 
-Because zooplankton lives deeper so its showing winter temp while phytoplankton at surface shows summer temp
+**How did Norwegian core proxies disagree about Mid-Holocene temps:**
+Phytoplankton - Warmer MH
+Zooplankton - Colder MH
 
-**What did models show about the Norwegian Sea in the MH:**  
-Summer surface was warmer but deeper water was cooler, so proxies at different depths recorded different trends
+**What was the reason for phyto/zoo plankton disagreeing on MH temp:**
+Phytoplankton recorded near surface temp = summer temp = which had a warmer anomaly
+Zooplankton recorded deep sea temp = winter temp = which had a colder anomaly
+Confirmed by models
 
 ## Lecture 8.3:
 
