@@ -2238,7 +2238,7 @@ Abrupt events characterized by Greenland warming several degrees within a few de
 **How were D-O events detected:**  
 δ18O measurements in the North Greenland Ice Core (NGRIP)
 
-**When was the las D-O event:**
+**When was the last D-O event:**
 Right before the younger dryas
 (before this right before older drays)
 

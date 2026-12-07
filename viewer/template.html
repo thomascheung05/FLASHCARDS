@@ -504,17 +504,13 @@
     const seenInDeck = order.filter(function (c) { return seen.has(c.id); }).length;
     el.seen.textContent = order.length ? "✓ " + seenInDeck + " / " + order.length + " done" : "";
 
-    // In shuffle mode the position in the shuffled deck means nothing, so
-    // only the "done" counter and the card's place in its set are shown.
     // Marked count covers the selected lecture (or the whole course for
     // "All lectures"), regardless of the "Marked only" filter.
     const lec = el.lecture.value;
     const markedHere = courseCards().filter(function (c) {
       return (lec === "" || c.lecture === lec) && marks.has(c.id);
     }).length;
-    el.progress.textContent = order.length && !el.shuffle.checked
-      ? (index + 1) + " / " + order.length + " · ★ " + markedHere + " marked"
-      : "★ " + markedHere + " marked";
+    el.progress.textContent = "★ " + markedHere + " marked";
 
     if (!order.length) {
       el.meta.textContent = "";
