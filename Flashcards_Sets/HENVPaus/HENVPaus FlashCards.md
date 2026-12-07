@@ -2232,6 +2232,9 @@ The freshwater input slows the ocean circulation (AMOC), causing temporary cooli
 \- Oldest Dryas (Heinrich event 1)
 ![](image-18.png)
 
+**What is the opposite of a Heinrich event:**
+Dansgaard-Oeschger
+
 **What are Dansgaard-Oeschger events:**  
 Abrupt events characterized by Greenland warming several degrees within a few decades (the warm counterpart of Heinrich events)
 ![](image-19.png)
@@ -2344,8 +2347,12 @@ MH = Mid-Holocene (6 kyr BP)
 
 **What was the Green Sahara Period:**  
 During the Mid-Holocene the Sahara was vegetated because the West African Monsoon extended much further north
-![](image-16.png)
-![](image-17.png)
+<table>
+  <tr>
+    <td><img src="image-16.png" width="100%"></td>
+    <td><img src="image-17.png" width="100%"></td>
+  </tr>
+</table>
 
 **What caused the Green Sahara:**  
 Orbital forcing (more NH summer insolation) strengthened the monsoon, amplified by vegetation and reduced dust feedbacks
