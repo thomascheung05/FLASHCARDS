@@ -1228,7 +1228,7 @@ Global heating necessary to bring earth back into equilibrium after doubling of 
 \- Mostly from Earth's building blocks (enstatite chondrites)  
 \- Some added later by water rich comets and outer asteroid belt material
 
-**What is the strongest GHG:**  
+**What GHG has the stronger affect in the atmosphere:**  
 Water vapour
 
 **Why is water such a strong GHG:**  
@@ -1252,7 +1252,7 @@ Absorbs widely across infrared
 \- Latent heat release  
 \- Horizontal atmospheric and oceanic transport
 
-**What are the main contributions to the greenhouse effect (4):**  
+**What are the main contributors to the greenhouse effect (4):**  
 \- ~50% water vapour  
 \- ~25% clouds  
 \- ~20% CO2  
@@ -1263,14 +1263,15 @@ Both longwave and shortwave
 
 **How does the water cycle shape the terrestrial environment (3):**  
 \- Water needed for life  
-\- Erosion (U-shaped glacial valleys, V-shaped canyons)  
-\- Glaciers created Great Lakes
+\- Erosion (U-shaped glacial valleys, V-shaped canyons, Glaciers created Great Lakes)
 
 **What are the main processes of the water cycle (4):**  
 \- Evaporation  
-\- Transpiration  
+\- Sublimation  
 \- Condensation  
 \- Precipitation
+
+![](image-21.png)
 
 **What are the main water reservoirs (3):**  
 \- Oceans  
@@ -1333,7 +1334,6 @@ Rich areas get richer, poor areas get poorer
 Difference between high and low salinity regions is increasing  
 (5.2% for 1960-2017)  
 
-
 ## Lecture 5.2:
 
 ### Carbon Cycle
@@ -1365,6 +1365,9 @@ Long = thousands - millions of years
 **Where is most carbon stored:**  
 Earth's crust  
 \>1000x ocean, >30 000x soils, >80 000x atmosphere
+
+**Does the Earth surface hold the most CO2:**
+NO, its the crust
 
 **Where has the anthropogenic carbon gone (3):**  
 \- ~43% stayed in atmosphere (240 PgC)  
@@ -1409,6 +1412,13 @@ Shallow soil layers (savannas, Africa)
 Flux is proportional to partial pressure difference between water and air
 (k is a constant)
 
+**A positive CO2 flux means what:**
+CO2 goes from ocean to atmosphere
+
+**Why is there high CO2 flux in the eastern Pacific:**
+Lots of upwelling
+Deep water has more dissoved Inorganic carbon
+
 **What is the inorganic ocean carbon cycle:**  
 Equilibrium between carbonic acid (H2CO3), bicarbonate (HCO3-) and carbonate ions (CO3 2-)
 
@@ -1429,9 +1439,14 @@ Carbonic acid (H2CO3) = 0.5%
 **What is the chemical buffer reaction:**  
 CO2 + CO3 (2-) + H2O ⇌ 2HCO3(-)
 
-**What does the chemical buffer do (2):**  
-\- Finds new equilibrium in 1 minute  
-\- Allows water to take up more CO2 than it otherwise could
+**What is the CO2 chemical buffer in the ocean:**
+When CO2 dissolves it reacts with carbonate right away which converts it to bicarbonate
+
+**Because of the chemical buffer, the DIC equations reach equilibrium in about ... :**
+1 minute
+
+**What is the effect of the CO2 chemical buffer:**
+Dissolve CO2 is removed meaning CO2 Partial Pressure in Water increase less and the Ocean can continue uptaking CO2
 
 **What is KH:**  
 Solubility of CO2  
@@ -1445,6 +1460,14 @@ KH decreases with temp
 **Why is KH important:**  
 Determines carbon storage in the ocean
 
+**How is KH different from CO2 flux:**
+KH = How much CO2 can be in the water
+Flux = How fast CO2 goes into water
+
+**If KH favours the foward reaction, what is the sign of flux:**
+Negative
+CO2 moving into ocean 
+
 **Where is ocean-atmosphere CO2 flux positive and negative:**  
 Positive (ocean emits) = tropics  
 Negative (ocean absorbs) = high latitudes  
@@ -1455,7 +1478,7 @@ Excess of bases over acids in water
 Alk = [HCO3-] + 2[CO3 2-] + [OH-] - [H+] + [B(OH)4-] + minor bases
 
 **Total alkalinity is dominated by:**  
-Bicarbonate HCO3 and carbonate ions CO3 through this reaction HCO3- ⇌ H(+) + CO3 (2-)
+Bicarbonate HCO3 and carbonate ions CO3 through this reaction HCO3(-) ⇌ H(+) + CO3 (2-)
 
 **What are the 3 ocean carbon pumps:**  
 \- Soft tissue pump  
@@ -1464,28 +1487,40 @@ Bicarbonate HCO3 and carbonate ions CO3 through this reaction HCO3- ⇌ H(+) + C
 
 **What is the soft tissue pump (3):**  
 \- Phytoplankton photosynthesis turns CO2 and water into OM 
-\- Organic matter can dissociate into DIC through respiration and remineralization
-\- A fraction of OM sinks from surface to depth
+\-Organic matter is converted back to DIC through remineralization, by bacterial respiration
+\- A small fraction of OM sinks from surface to depth
 
 **What is the photosynthesis equation:**  
 6CO2 + 6H2O ⇌ C6H12O6 + 6O2
+
+**How does the soft tissue pump move DIC downwards:**
+OM is converted back to DIC at the surface but it is then re-used for photosynthesis right away (photosynthesis net reduces DIC at surface). 
+BUT when OM is converted back to DIC at depths it stays as DIC.
 
 **What is the carbonate pump:**  
 Species produce calcium carbonate  
 Ca2+ + 2HCO3- ⇌ CaCO3 + CO2 + H2O
 
-**Why is the carbonate pump important:**  
-Influences both DIC and Alk  
-\- 1 carbon out of 2 is sequestered (in CaCO3 while CO2 escpaes)
-\- But we loose 2 bicarbonate so loose 2 carbonate
-\- Water looses ability to buffer carbon, less carbon is put in ocean
+**How does the carbonate pump influence both DIC and ALK and what effect does this have**  
+\- 1 CO3 to make 1 CaCO3
+\- 1 CO3 is equivalent to 2 HCO3 (CO3 twice as good at ALK)
+\- DIC reduced by 1 but ALK reduced by 2 
+\- 1 unit less of carbon but 2 units less space for carbon
+(DIC is people sitting in chairs ALK is chairs, we remove 1 person sitting but remove 2 chairs, someone now needs to stand)
+\- The buffer reaction is reversed, CO2 is produced, less CO2 can dissolve 
 
-**Where does calcite and aragonite dissolve:**  
-At depth with cold and high pressure, after particles and dead organisms fall
+**Where does CaCO3 dissolve:**  
+At depth with cold and high pressure (CaCO3 saturated at surface), after particles and dead organisms fall
 
-**What influenece does calcite/aragonite dissolivng has:**
-Restores DIC and ALK at deeper depths 
-CaCO3 + CO2 + H2O ⇌ Ca2+ + 2HCO3-  
+**What is the CaCO3 saturation state Ω:**  
+Ω = [Ca2+] x [CO3 2-] (dissolved stuff) / [CaCO3] (Shell / Skeleton (aragonite))
+
+![](image-13.png)
+
+**What do the saturation states mean (3):**  
+Ω = 1 = equilibrium (no dissolving or precipitating)  
+Ω > 1 = supersaturated (aragonite precipitates)  
+Ω < 1 = undersaturated (aragonite dissolves)
 
 **What is the solubility pump:**  
 Cold DIC rich surface water sinks (like at high latitudes)  
@@ -1496,24 +1531,12 @@ Cold DIC rich surface water sinks (like at high latitudes)
 **What it the consequence of DIC being higher at depth:**
 Makes atmospheric CO2 lower than if ocean was homogeneous (it can't escape)
 
-** In what situation is deep ocean carbon released into the atmosphere:**
+**In what situation is deep ocean carbon released into the atmosphere:**
 When there is upwelling
-
-**What is the saturation state Ω:**  
-Ω = [Ca2+] x [CO3 2-] (dissolved stuff) / [CaCO3] (Shell / Skeleton (aragonite))
-![](image-13.png)
-
-**What do the saturation states mean (3):**  
-Ω = 1 = equilibrium (no dissolving or precipitating)  
-Ω > 1 = supersaturated (aragonite precipitates)  
-Ω < 1 = undersaturated (aragonite dissolves)
-
-**What is the relevanec of the Calcium saturation state for long term carbon cycle:**
-Determines how much CaCO3 makes it to the bottom to get buried ans stored 
 
 **What is the glacial-carbon pump positive feedback:**  
 \- Colder -> glaciation -> Ocean holds more CO2 -> Colder 
-\- Bio pump becomes more efficient
+\- + Bio pump becomes more efficient
 
 **What is the CO2 and Methance concentration difference between glaical and interglacial period and how much radiative forcing is this equivalent to:**
 CO2 = 80ppm
@@ -1611,6 +1634,213 @@ CH4 + 10O2 → CO2 + H2O + 5O3 + 2OH
 
 ### Climate Models
 
+**What is a climate model:**  
+A mathematical representation of the climate system derived from physical, biological and chemical principles, and the way the resulting equations are solved
+
+**Climate models give a discrete solution in space and time, what does this mean:**  
+Results are averages over regions (size depends on model resolution) and for specific times
+
+**What was one of the first major uses of digital computers after WW2:**  
+Numerical weather prediction (NWP)  
+
+**How did models evolve over time drastically increasing complexity:**
+Adding 1 new component/process at at time
+
+**What year did a lot of processes get added:**
+After 2000
+
+**What are parameterisations:**  
+Rules that dictate what processes are doing inside grids based on what the equations say the variables are for that grid
+(you can't count every person in a stadium, but you know the stadium is 80% full on game day. So you estimate the crowd's noise, the food sales, and the traffic from that one number)
+
+**What are the 2 types of inputs to a climate model:**  
+\- Boundary conditions (generally fixed)  
+\- External forcings (drive climate change)
+
+**What are examples of climate forcings (4):**  
+\- Solar strength  
+\- Earth's orbit  
+\- Volcanic aerosols  
+\- Greenhouse gases  
+(+ ice sheets and meltwater when not explicitly modelled, slow responses / feedbacks over long timescales)
+
+**What are examples of boundary conditions (3):**  
+\- Orography and bathymetry  
+\- Land/sea mask  
+\- Land surface properties (vegetation, roughness, lakes, rivers)
+
+**What are 3 types of global model grids:**  
+\- Latitude-longitude  
+\- Yin-Yang (2 limited area models coupled on 2 panels)  
+\- Cubed sphere
+
+**What is the difference between verification and validation:**  
+\- Verification: the numerical model solves the equations correctly (are the equations right)  
+\- Validation: model results are sufficiently close to reality (are the results right)
+
+**Is validation ever complete:**  
+No
+
+**What is the RMSE and what is it used for:**  
+Root mean square error, simplest metric to evaluate model performance  
+RMSE = √( 1/n Σ (Ts,mod - Ts,obs)² )  
+n = number of grid points with observations
+
+**What are MIPs:**  
+Model Intercomparison Projects - define the conditions of standard simulations (e.g. CMIP5)
+
+**What are the 3 steps (classical tests) to evaluate climate models:**  
+\- Historic: climate of the last 50-150 years (mean state, variability, climate change)  
+\- Long term: paleoclimate (last millennium, Holocene, LGM, more distant past)  
+\- Experiments: idealised test cases (2xCO2, water hosing) - how different models respond to the same forcing
+
+**How can models distinguish natural vs anthropogenic effects (fingerprinting):**  
+Compare simulations with only natural forcings vs natural + human forcings to observations  
+(only natural + human matches recent warming)
+
+**Why is the multi-model mean useful (2):**  
+\- Offers summary of ensemble behaviours 
+\- Has smaller biases than individual models
+
+**What is the simplest bias correction:**  
+Assume constant bias  
+xcorr(t) = xmod(t) - Bias((x̄mod - x̄obs))
+or
+x̄obs + Anomaly ((xmod(t) - x̄mod)) 
+
+**What is a variable bias correction (from quasi-equilibrium):**  
+Correction based on previous simulations compared to observations  
+e.g. if model systematically underestimates warming trend, amplify the long-term trend
+
+**What is model drift:**  
+Model starting far from its equilibrium slowly drifts towards it  
+
+**What technique do we use to correct for model drift:**
+Non-stationary correction =  remove the drift (e.g. subtract mean of past simulations / control run)
+
+**What are the 3 main types of climate models (simplest to most complex):**  
+\- EBMs (Energy Balance Models)  
+\- EMICs (Earth Models of Intermediate Complexity)  
+\- GCMs (General Circulation Models)
+
+**Which type of climate model is best:**  
+None, each has its own specific purpose, they are complementary
+
+**What must at least be represented in most climate studies (3):**  
+Physical behaviour of the
+\- Atmosphere
+\- Ocean 
+\- Sea ice
+
+**What are EBMs:**  
+Energy balance model - very simple version of climate dynamics with variables averaged over large resiongs 
+
+**In EBMs many processes are ... or ... :**
+Parameterized or not represented
+
+**Ooften EBMs are what dimension (2):**
+0 or 1
+
+**What is the EBM equation:**  
+Cm ∂Ti/∂t = ( Si/4 (1 - αi) - A↑ ) + Dtransp  
+A↑ = εσTs⁴τa  
+(heat storage change = absorbed solar - emitted IR + transport)
+
+**What are EMICs:**  
+Between EBMs and GCMs, simplifications and parameterisations of some processes explicitly resolved in GCMs, but still include Earth's geography  
+
+**Normally EMICs are what dimension (2) with wat side grid:**
+\- 2-D or 3-D
+\- Coarse grid ~300km
+
+**What are GCMs:**  
+Most precise and complex description of the climate system, try to include all important properties at the most affordable resolution  
+(~100-200km)
+
+**What are the 3 types of GCMs (simplest to most complex):**  
+\- AGCMs (atmosphere only)  
+\- AOGCMs (atmosphere-ocean)  
+\- Earth system models
+
+**What are RCMs:**  
+Regional Climate Models - more detailed investigation on a smaller domain (higher resolution)
+
+**How does an RCM work:**  
+RCM has a limited area while its boundaries are forced by a GCM (one way nesting)
+
+**What are the 5 components of a climate model and what links them:**  
+\- Atmosphere  
+\- Ocean  
+\- Sea ice  
+\- Ice sheet  
+\- Land surface  
+Linked by a coupler
+
+**How many equations and unknowns are there for the atmosphere and what are the unknowns:**  
+7 equations, 7 unknowns  
+u, v, w (velocity), p (pressure), T (temperature), q (specific humidity), ρ (density)
+
+**What are the 7 atmospheric equations (5 groups):**  
+\- (1-3) Newton's second law (momentum in 3D)  
+\- (4) Continuity equation (conservation of mass)  
+\- (5) Conservation of water vapour  
+\- (6) First law of thermodynamics (conservation of energy)  
+\- (7) Equation of state (p = ρRgT)
+
+**What is added to the 7 atmospheric equations:**  
+Model "physics": parameterisation of sub-grid processes, radiative fluxes, turbulent fluxes...
+
+**How many equations for the ocean and what are the unknowns:**  
+5 equations  
+\- Velocity
+\- Density
+\- Temperature
+\- Salinity
+
+**The development of sea ice is divided into what 2 parts:**  
+\- Thermodynamics (growth / decay)  
+\- Large scale dynamics
+
+**How is sea ice thermodynamics modelled:**  
+1D heat diffusion equation for temperature inside snow and ice  
+
+**For sea ice how is surface and basal melting / accretion computed:**
+Energy balance at interfaces
+
+**How is sea ice dynamics modelled and what forces act on it (5):**  
+2D continuum  
+\- Air drag  
+\- Water drag  
+\- Coriolis  
+\- Ocean surface tilt  
+\- Internal forces
+
+**What is the ice sheet conservation of volume equation:**  
+∂H/∂t = -∇·(umH) + Mb  
+Change in thickness = transport + mass balance (accumulation - melting)
+
+**What is the land surface temperature energy balance:**  
+ρcp hsu ∂Ts/∂t = (1-α)Fsol + FIR↓ + FIR↑ + FSE + FLE + Fcond  
+Net solar + IR down/up + sensible + latent + conduction (+ snow melt/accumulation)
+
+**What are DGVMs:**  
+Dynamic Global Vegetation Models - compute vegetation cover dynamics in response to climate change
+
+**What is an example of land surface modelling from the lecture:**  
+Great Green Wall - replacing desert fractions with mixes of grass, shrubs and trees to test impact on climate
+
+**What is the general equation for marine biogeochemistry models:**  
+dTrac/dt = Fdiff + Sources - Sinks  
+(local change + transport = diffusion + biogeochemical processes)
+
+**Why are marine biogeochemical variables called tracers:**  
+They are transported and diffused by the ocean flow
+
+**What are sources of uncertainty in climate models (3):**  
+\- Parameterisations / approximations of unresolved processes  
+\- Resolution (discrete solution)  
+\- Inputs: forcings and boundary conditions (+ model biases / drift)
+
 ## Lecture 7.1:
 
 ### Current Climate Change
@@ -1668,11 +1898,16 @@ Warmer
 **What is causing the imbalance in energy flux:**  
 Excessive absorption
 
+![](image-22.png)
+
 **The heating of ... is the principal factor explaining the variation in energy inventory:**  
 Ocean (high confidence)
 
 **What is the principal contributor to the positive energy forcing:**  
 CO2
+
+**What has compensated for a part of GHG warming:**
+Tropospheric Aerosols
 
 **There has been how much warming during the 2011-2020 period:**  
 +1.09 deg C relative to 1850-1900 base period
@@ -1699,6 +1934,7 @@ Increased globally
 
 **The global water cycle has ... since 1980:**  
 Intensified
+Probable
 
 **How has total water vapour in atmosphere changed:**  
 Increased  
@@ -1717,6 +1953,9 @@ Ocean = more evaporation
 **Monsoon precipitation has ... since the 1981 with a ... confidence:**  
 increased with a medium confidence
 
+**Where have monsoons increased the most:**
+Northern Hemisphere
+
 **The number of extra tropical cyclones has ... in the NH and SH:**  
 probably increased
 
@@ -1724,10 +1963,14 @@ probably increased
 Widened and strengthened
 
 **How is the change in arctic and antarctic sea ice different:**  
-Antarctica has not declined like the arctic (trend is not clear)
+Antarctica has not declined like the arctic (trend is much less clear)
 
 **Temperature in the top ... m of ground has ... :**  
 Top 30 m of ground has risen
+
+**Ocean heat content has not risen this fast since:**
+Last deglaciation 
+18-11k years ago 
 
 **How has salinity changed since 1950:**  
 Salinity contrast at large scale has increased.
@@ -1736,11 +1979,15 @@ Salty places are saltier less salty places are fresher.
 **The AMOC has been stable for the last ... years but has started to ... in ... :**  
 Stable in the last 8000 years but has started to decline in the 20th century
 
-**Sea level has ... and this has ... in the 20th century:**  
+**Sea level has ... and this increase has ... in the 20th century:**  
 It has increased and this increase is accelerating
 
 **Since 1901 how much has sea level risen:**  
 0.15 to 0.25 m
+
+**Besides warming, and sea level rise the ocean has experienced (2):**
+\- Deoxygenation 
+\- Acidification 
 
 **With climate change animals have been migrating:**  
 Polewards
@@ -1783,7 +2030,7 @@ Often too specific and can't be answered by science
 To what extent has climate change altered the probability and intensity of an observed event
 
 **This rewording of questions into a more scientific language is called:**  
-Extreme event distribution
+Extreme event attribution
 
 **What are the types of climate extremes (6):**  
 \- Temp  
@@ -1870,10 +2117,10 @@ Seasonality
 Snow melt changes
 
 **Hydrological models project what about future flooding:**  
-There will be more
+More terrestrial surfaces will be more affected by flooding than less effected by flooding
 
 **what is a drought:**  
-Abnormally dry period that leads to disequilibrium in hydrological cycle
+Abnormally dry period that leads to a serius disequilibrium in hydrological cycle
 
 **What is a meteorology drought:**  
 not enough rain
@@ -1893,11 +2140,11 @@ Eleve
 **When it comes to drought there is a lot of … and … :**  
 Uncertainty and regional differences
 
-**Where are droughts expected to get worse (4):**  
-\- Africa  
-\- Australia  
-\- Mediterranean  
-\- East Asia
+**What regions are expected to be hit with worse droughts (4):**
+\- Africa
+\- Med
+\- East asia
+\- Australia 
 
 **It is … that tropical cyclone rainfall will increase:**  
 Very probable
@@ -1934,7 +2181,8 @@ Things that modify weather phenomena
 \- Poleward shift of extratropical jet and storm track  
 \- Changing frequency of ENSO events
 
-**At the regional scale, what shapes changes in temperature extremes (3):**  
+**At the regional scale, what shapes changes in temperature extremes (4):**  
+\- Large-scale circulation patterns and modes of variability
 \- Feedbacks  
 \- Local and regional forcings  
 \- Natural variability
@@ -1961,13 +2209,16 @@ Thermodynamic are more global while dynamic are regional and more uncertain
 \- Fluvial engineering  
 \- Land use and cover
 
+**The relative importance of factors affecting droughts is ...:**
+Specific to each event 
+
 **How do thermodynamic drivers affect drought:**  
 increase in atmospheric evaporative demand caused by changes in temp, wind speed, relative humidity
 
 **How do dynamic drivers affect drought:**  
 Changes in precipitation and sunshine duration
 
-**what is the attribution process for extreme events (5):**  
+**What is the attribution process for extreme events (5):**  
 \- Identify  
 \- Observer  
 \- Hypothesize  
@@ -2007,8 +2258,8 @@ Why did this event happen and how is it affected by anthro
 **Climate change affects what part of the world:**  
 All of it
 
-**What extreme events have the highest confidence:**
-Heat
+**What extreme event has the highest confidence:**
+Heat 
 
 **What are the 3 categories of impacts:**  
 \- Human and society systems  
@@ -2020,8 +2271,9 @@ Heat
 \- Vulnerability  
 \- Magnitude of event
 
-**Extreme impacts don't need ... :**  
+**Extreme impacts don't need ... as long as ...:**  
 Extreme events
+Vulnerability and exposure are high
 
 **What are the two combined conditions that can lead to a catastrophe:**  
 \- Dangerous physical event  
@@ -2046,7 +2298,10 @@ Principal risks that cause lots of harm at a large scale
 \- Water security  
 \- Peace and human mobility
 
-**what is vulnerability:**  
+**What is essential to repsonding to inevitable climatic risks:**
+Adaptation 
+
+**What is vulnerability:**  
 Predisposition to negative effects
 
 **What is exposition:**  
@@ -2226,6 +2481,7 @@ The freshwater input slows the ocean circulation (AMOC), causing temporary cooli
 **Name 2 Heinrich events:**  
 \- Younger Dryas (Heinrich event 0)  
 \- Oldest Dryas (Heinrich event 1)
+
 ![](image-18.png)
 
 **What is the opposite of a Heinrich event:**
@@ -2233,6 +2489,7 @@ Dansgaard-Oeschger
 
 **What are Dansgaard-Oeschger events:**  
 Abrupt events characterized by Greenland warming several degrees within a few decades (the warm counterpart of Heinrich events)
+
 ![](image-19.png)
 
 **How were D-O events detected:**  
@@ -2277,6 +2534,7 @@ Small changes (<1°C) within glacial or interglacial periods
 
 **How do you calculate Delta O18:**
 (((O18/O16)sample / (O18/016)standard) - 1) * 100
+
 ![](image-15.png)
 
 **By definition of the  Delta O18 what is today Delta O18:**
@@ -2323,6 +2581,7 @@ Stomata size
 **How can fossil leaves indicate past temperature:**
 Leaf shape
 More jagged = more cold 
+
 ![](image-20.png)
 
 **Why does the antartica ice core go further back in time:**
@@ -2343,12 +2602,10 @@ MH = Mid-Holocene (6 kyr BP)
 
 **What was the Green Sahara Period:**  
 During the Mid-Holocene the Sahara was vegetated because the West African Monsoon extended much further north
-<table>
-  <tr>
-    <td><img src="image-16.png" width="100%"></td>
-    <td><img src="image-17.png" width="100%"></td>
-  </tr>
-</table>
+
+![](image-16.png.png)
+
+![](image-17.png.png)
 
 **What caused the Green Sahara:**  
 Orbital forcing (more NH summer insolation) strengthened the monsoon, amplified by vegetation and reduced dust feedbacks
@@ -2425,72 +2682,3 @@ The carbon cycle stops (no weathering) so volcanic CO2 accumulates in the atmosp
 2\. Sea ice melts, albedo drops, more heat absorbed  
 3\. Tropical water evaporates, water vapour adds to greenhouse effect, surface temp reaches 40°C  
 4\. Carbonic acid rain erodes rocks as glaciers retreat, new life forms emerge with high genetic diversity
-
-**What is the equation for long term CO2 changes:**  
-∂[CO2]/∂t = Volc(t) - (Weath(t) + Org(t))  
-Volc = volcanic / metamorphic outgassing  
-Weath = silicate weathering and carbonate sedimentation  
-Org = long term burial of organic matter
-
-**On million year timescales, carbon cycle and climate are:**  
-Strongly linked
-
-**What has happened to temp over the last 65 Myr:**  
-Gradual cooling, a transition from greenhouse to icehouse climate
-
-**What was the PETM and what happened:**  
-Paleocene Eocene Thermal Maximum (55 Myr ago)  
-Global temp rose more than 5°C in ~10 000 years (possibly from a methane burp)
-
-**What evidence shows a warm Arctic ~60 Myr ago:**  
-\- Breadfruit trees above the Arctic circle in Canada  
-\- Fossil forests on Ellesmere and Axel Heiberg (~80°N) with 35 m sequoias
-
-**What are the possible causes of Cenozoic glaciation (3):**  
-\- External (sun) - unlikely  
-\- Plate tectonics - direct effect on climate and ice sheets (albedo)  
-\- CO2 - indirect effect of plate tectonics
-
-**What are tectonic scale cooling mechanisms during the Cenozoic:**  
-\- Less volcanic CO2  
-\- More weathering  
-\- More ocean heat transport  
-\- Tectonic changes (Atlantic widened, Pacific shrank, India and Australia separated from Antarctica, India collided with Eurasia, ocean gateways opened and closed)
-
-**How does the BLAG hypothesis explain Cenozoic climate:**  
-55-15 Mya spreading decreased = cooling (consistent)  
-15 Mya to present spreading increased = should warm (inconsistent)  
-So it can't explain the cooling alone
-
-**What 3 criteria must the uplift weathering hypothesis meet:**  
-\- High altitude terrain must be exceptionally large today  
-\- It must cause unusual rock fragmentation  
-\- Fragmentation and exposure must enhance chemical weathering
-
-**What supports the uplift weathering hypothesis:**  
-10 fold increase of sediment to the Indian Ocean from steep Himalayan terrain and the powerful South Asian monsoon (Tibetan-Himalayan complex)
-
-**BLAG or uplift weathering:**  
-No proof of either, maybe a combination (Himalayan uplift balancing increased CO2 from spreading). Both control climate via CO2 so the CO2 record is the test
-
-**When did the Isthmus of Panama close and what followed:**  
-Complete closure ~4 Mya  
-North America glaciation 2.7 Mya
-
-**How could Panama closure have triggered ice sheet growth:**  
-Stopped westward flow of warm salty water, redirecting it into the Gulf Stream. Saltier northward flow slowed sea ice formation and less sea ice made more moisture available on land for ice sheets
-
-**What is the counter argument to Panama closure causing glaciation:**  
-Warmer N Atlantic would also increase summer melting of snow and ice
-
-**The gateway debate centers around the role of:**  
-Latent heat (a warmer ocean releases more latent heat / moisture for ice sheet growth)
-
-**What are the causes of the global cooling trend over the last 55 Myr (4):**  
-\- Decrease in ocean floor spreading rate  
-\- Uplift weathering  
-\- Ocean heat transport through gateways  
-\- Ice-albedo feedbacks
-
-**Does the polar position hypothesis explain all glaciations:**  
-No, it works for some periods but there were times with continents at the poles and no ice sheets (and vice versa), so it isn't enough alone
