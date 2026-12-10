@@ -1261,7 +1261,7 @@ Absorbs widely across infrared
 **Clouds influence which radiation fluxes:**  
 Both longwave and shortwave
 
-**How does the water cycle shape the terrestrial environment (3):**  
+**How does the water cycle shape the terrestrial environment (2):**  
 \- Water needed for life  
 \- Erosion (U-shaped glacial valleys, V-shaped canyons, Glaciers created Great Lakes)
 
@@ -1501,7 +1501,7 @@ BUT when OM is converted back to DIC at depths it stays as DIC.
 Species produce calcium carbonate  
 Ca2+ + 2HCO3- ⇌ CaCO3 + CO2 + H2O
 
-**How does the carbonate pump influence both DIC and ALK and what effect does this have**  
+**How does the carbonate pump influence both DIC and ALK and what effect does this have:**  
 \- 1 CO3 to make 1 CaCO3
 \- 1 CO3 is equivalent to 2 HCO3 (CO3 twice as good at ALK)
 \- DIC reduced by 1 but ALK reduced by 2 
@@ -1678,9 +1678,6 @@ Rules that dictate what processes are doing inside grids based on what the equat
 \- Verification: the numerical model solves the equations correctly (are the equations right)  
 \- Validation: model results are sufficiently close to reality (are the results right)
 
-**Is validation ever complete:**  
-No
-
 **What is the RMSE and what is it used for:**  
 Root mean square error, simplest metric to evaluate model performance  
 RMSE = √( 1/n Σ (Ts,mod - Ts,obs)² )  
@@ -1689,7 +1686,7 @@ n = number of grid points with observations
 **What are MIPs:**  
 Model Intercomparison Projects - define the conditions of standard simulations (e.g. CMIP5)
 
-**What are the 3 steps (classical tests) to evaluate climate models:**  
+**What are the 3 classical tests to evaluate climate models:**  
 \- Historic: climate of the last 50-150 years (mean state, variability, climate change)  
 \- Long term: paleoclimate (last millennium, Holocene, LGM, more distant past)  
 \- Experiments: idealised test cases (2xCO2, water hosing) - how different models respond to the same forcing
@@ -1711,9 +1708,12 @@ x̄obs + Anomaly ((xmod(t) - x̄mod))
 **What is a variable bias correction (from quasi-equilibrium):**  
 Correction based on previous simulations compared to observations  
 e.g. if model systematically underestimates warming trend, amplify the long-term trend
+![](image-23.png)
 
 **What is model drift:**  
 Model starting far from its equilibrium slowly drifts towards it  
+Or vice versa
+![](image-24.png)
 
 **What technique do we use to correct for model drift:**
 Non-stationary correction =  remove the drift (e.g. subtract mean of past simulations / control run)
@@ -1749,7 +1749,7 @@ A↑ = εσTs⁴τa
 **What are EMICs:**  
 Between EBMs and GCMs, simplifications and parameterisations of some processes explicitly resolved in GCMs, but still include Earth's geography  
 
-**Normally EMICs are what dimension (2) with wat side grid:**
+**Normally EMICs are what dimension (2) with what size grid:**
 \- 2-D or 3-D
 \- Coarse grid ~300km
 
@@ -1845,6 +1845,13 @@ They are transported and diffused by the ocean flow
 
 ### Current Climate Change
 
+**What are the 5 confidence levels:**
+Very high
+High
+Medium
+Low
+Very low
+
 **What is climatic causality:**  
 Link between forcing and observed change
 
@@ -1900,6 +1907,9 @@ Excessive absorption
 
 ![](image-22.png)
 
+**What is causing excessive absoption that is causing the energy imbalance:**
+Mainly more GHG are absorbing energy and leaving less to escape to space 
+
 **The heating of ... is the principal factor explaining the variation in energy inventory:**  
 Ocean (high confidence)
 
@@ -1917,6 +1927,12 @@ After 1970
 
 **What region warms the most:**  
 Arctic
+
+**What are atmospheric indicators of climate change (4):**
+\- Changing temp 
+\- Changing water cycle
+\- Changing storms
+\- Changing atmospheric circulation 
 
 **Does the ocean or land warm more:**  
 Land (1.5 °C vs 0.88 °C)
@@ -1962,11 +1978,23 @@ probably increased
 **How has the Hadley cell changed since 1980 (2):**  
 Widened and strengthened
 
+**What are cryosphere indicators of climate change (3):**
+\- Changing sea ice 
+\- Changing ice sheet mass
+\- Changing permaforst 
+
 **How is the change in arctic and antarctic sea ice different:**  
 Antarctica has not declined like the arctic (trend is much less clear)
 
 **Temperature in the top ... m of ground has ... :**  
 Top 30 m of ground has risen
+
+**What are some oceanic indicators of climate change (5):**
+\- Changing heat content
+\- Changing salinity
+\- Changing circulation
+\- Changing sea level 
+\- Acidification and deoxygenation 
 
 **Ocean heat content has not risen this fast since:**
 Last deglaciation 
@@ -2078,6 +2106,11 @@ Vary differently
 
 ![](image-6.png)
 
+**Give and example of precipitation averages vs extremes being different:**
+Might have average being low precip (drought)
+But then get precip extremes (big storms)
+Like in NA, SA, Europe
+
 **The direction and intensity of future extremes compared to the average depends on:**  
 The variable we are looking at
 
@@ -2149,15 +2182,15 @@ Uncertainty and regional differences
 **It is … that tropical cyclone rainfall will increase:**  
 Very probable
 
-**How will the latitude of max intensity for cyclones change in the western north pacific and what is the confidence for this:**  
+**How will the latitude of max intensity for tropical cyclones change in the western north pacific and what is the confidence for this:**  
 Shift poleward  
 Probable
 
 **How will tropical cyclone frequency change and what is its confidence:**  
-Less or the same number of storms  
+Less or the same number of storms but more intense   
 Probable
 
-**How will peak wind speed and the share of Cat 4-5 storms change and what is the confidence on this:**  
+**For tropical cyclones how will peak wind speed and the share of Cat 4-5 storms change and what is the confidence on this:**  
 Increase  
 Very probable
 
@@ -2187,7 +2220,7 @@ Things that modify weather phenomena
 \- Local and regional forcings  
 \- Natural variability
 
-**What are some specific things that affect temperature extremes (3):**  
+**What are some specific anthropogenic things that affect temperature extremes (3):**  
 \- Anthropogenic aerosols  
 \- Irrigation and cropland expansion  
 \- Urbanization
@@ -2303,13 +2336,20 @@ Adaptation
 
 **What is vulnerability:**  
 Predisposition to negative effects
+If an extreme event happened I would be badly effected
 
 **What is exposition:**  
 Presence of people, services, infrastructure, resources in susceptible areas
+I am in a place where an extreme event could affect me
 
 **What is disaster risk management, and what are its goals:**  
-Disaster risk management is the process of designing, implementing, and evaluating strategies, policies, and measures to better understand disaster risk, reduce and transfer it, and continuously improve preparedness, response, and recovery. Its  
-explicit aim is to increase human security, well-being, quality of life, resilience, and sustainable development.
+Disaster risk management is the process of 
+\- designing, 
+\- implementing, and 
+\- evaluating 
+strategies, policies, and measures 
+to better understand disaster risk, reduce and transfer it, and continuously improve preparedness, response, and recovery. 
+Its explicit aim is to increase human security, well-being, quality of life, resilience, and sustainable development.
 
 **What is resilience:**  
 Capacity for a system to anticipate absorbed and adapt or rebuild after an event
@@ -2460,7 +2500,8 @@ The perihelion was in NH summer so NH summer got more insolation (~500 W/m2 at 6
 The 3 cycles have different timescales so we take the sum of all the waves
 
 **What is Milankovitch theory used for:**  
-Explaining glacial - interglacial cycles: orbital-scale changes in insolation (especially summer insolation at high NH latitudes) allow ice sheets to expand and retreat
+Explaining glacial - interglacial cycles
+Orbital-scale changes in insolation (especially summer insolation at high NH latitudes) allow ice sheets to expand and retreat
 
 **How do tectonic vs orbital scale changes affect glacication:**  
 Tectonic = allows ice sheets to develop (ice ages)  
@@ -2607,8 +2648,9 @@ During the Mid-Holocene the Sahara was vegetated because the West African Monsoo
 
 ![](image-17.png.png)
 
-**What caused the Green Sahara:**  
-Orbital forcing (more NH summer insolation) strengthened the monsoon, amplified by vegetation and reduced dust feedbacks
+**What caused the Green Sahara (2):**  
+\- Orbital forcing (more NH summer insolation) strengthened the monsoon 
+\- Amplified by vegetation and reduced dust feedbacks
 
 **When did the Sahara Greening occur and what does this alling with:**
 11k years ago
