@@ -1160,7 +1160,7 @@ Climate feedback parameter - Parametre retroactive climatique
 **How is the climate feedback parameter measured:**  
 For each 1 K of warming, how many extra W/m² does the planet gain or lose
 
-**What does is mean if λis very negative:**  
+**What does is mean if λ is very negative:**  
 Strong damping (negative feedback)
 
 **What is the equation for change in temperature due to a forcing at equilibrium:**  
@@ -1180,6 +1180,9 @@ Because there is a linear relationship with ΔTs
 **What is the standard measure of climate sensitivity:**  
 Double CO2
 
+**What is equilibrium climate sensitivity (ECS):**  
+Global heating necessary to bring earth back into equilibrium after doubling of CO2
+
 **How much is the current forcing from anthropogenic CO2:**  
 R = 1.95 W/m2
 
@@ -1194,10 +1197,10 @@ Around 4 W/m2
 **The IPCC reports what warming range due to doubling CO2:**  
 1.5 to 4.5 K
 
-**Why is the IPCC ECS range so high (2):**  
-\- Complicated feedbacks - Cloud  
-\- Non linear ECS / Feedback relationship - As feedbacks reach 0, a small change in feedback create large ECS change  
-\- General model uncertainty - not as important / interesting
+**Why is the IPCC ECS range so high:** 
+It only considers plank feedbacks (very negative)
+And does not consider other positive feedbacks that inc ECS 
+(complicated feedbaks like clouds, albedo, water vapour)
 
 ![](p28_060.png)
 
@@ -1208,16 +1211,13 @@ They are leaving out important feedbacks
 **If we consider the ΔT from 2XCO2 to be 3 K (middle of the range) what value for λ do we get:**  
 -1.3
 
-**Considering this λ= -1.3 value, in this scenario what is the λfor planck feedback and non planck feedbacks:**  
+**Considering this λ = -1.3 value, in this scenario what is the λ for planck feedback and non planck feedbacks:**  
 Planck feedback λ= -3.3 (known)  
 Non Planck feedbacks λ= +2 (calculated from λ= sum of all λ)
 
-**What do these planck and non plank λvalues tell us about climate stability:**  
+**What do these planck and non plank λ values tell us about climate stability:**  
 Non planck feedbacks are positive and cause climate instability  
 But the negative planck feedback outbalances this and makes climate stable overall
-
-**What is equilibrium climate sensitivity (ECS):**  
-Global heating necessary to bring earth back into equilibrium after doubling of CO2
 
 ## Lecture 5.1:
 
