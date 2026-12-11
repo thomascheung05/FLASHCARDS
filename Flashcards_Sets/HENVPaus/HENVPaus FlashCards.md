@@ -933,7 +933,7 @@ Warm phase - clear skies and calm winds warm SST
 “Primes” monsoons making them stronger
 
 **How does the MJO affect cyclones:**
-
+Ideal conditions for tropical cyclones
 They cluster around the warm phase
 
 **How does the MJO affect El Nino:**  
@@ -1021,7 +1021,7 @@ Something that causes desiquilibrium
 **What is a feedback:**  
 When outputs are re-inputed
 
-**What are the 3 types of forcings categories:**  
+**What are the 3 types of forcings measurement categories:**  
 \- Instantaneous radiative forcing  
 \- Stratospherically adjusted radiative forcing  
 \- Effective radiative forcing
