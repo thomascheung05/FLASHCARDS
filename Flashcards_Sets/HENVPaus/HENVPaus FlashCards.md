@@ -1674,9 +1674,11 @@ Rules that dictate what processes are doing inside grids based on what the equat
 \- Yin-Yang (2 limited area models coupled on 2 panels)  
 \- Cubed sphere
 
-**What is the difference between verification and validation:**  
-\- Verification: the numerical model solves the equations correctly (are the equations right)  
-\- Validation: model results are sufficiently close to reality (are the results right)
+**What is verification:**
+The numerical model solves the equations correctly (are the equations right)  
+
+**What is validation:**
+Model results are sufficiently close to reality (are the results right)
 
 **What is the RMSE and what is it used for:**  
 Root mean square error, simplest metric to evaluate model performance  
@@ -1691,13 +1693,18 @@ Model Intercomparison Projects - define the conditions of standard simulations (
 \- Long term: paleoclimate (last millennium, Holocene, LGM, more distant past)  
 \- Experiments: idealised test cases (2xCO2, water hosing) - how different models respond to the same forcing
 
-**How can models distinguish natural vs anthropogenic effects (fingerprinting):**  
+**How can models distinguish natural vs anthropogenic effects and what is this called:**  
 Compare simulations with only natural forcings vs natural + human forcings to observations  
-(only natural + human matches recent warming)
+Called fingerprinting
 
 **Why is the multi-model mean useful (2):**  
 \- Offers summary of ensemble behaviours 
 \- Has smaller biases than individual models
+
+**What are the 3 kinds of model corrections and when do you use each:**
+\- Constant = Error is constant throughout run
+\- Variable = Error is not constant
+\- Non-stationary = Model is drifing 
 
 **What is the simplest bias correction:**  
 Assume constant bias  
@@ -1738,7 +1745,7 @@ Energy balance model - very simple version of climate dynamics with variables av
 **In EBMs many processes are ... or ... :**
 Parameterized or not represented
 
-**Ooften EBMs are what dimension (2):**
+**Often EBMs are what dimension (2):**
 0 or 1
 
 **What is the EBM equation:**  
@@ -1765,8 +1772,9 @@ Most precise and complex description of the climate system, try to include all i
 **What are RCMs:**  
 Regional Climate Models - more detailed investigation on a smaller domain (higher resolution)
 
-**How does an RCM work:**  
-RCM has a limited area while its boundaries are forced by a GCM (one way nesting)
+**How does an RCM work and what is this strategy called:**  
+RCM has a limited area while its boundaries are forced by a GCM 
+One way nesting
 
 **What are the 5 components of a climate model and what links them:**  
 \- Atmosphere  
@@ -1782,10 +1790,10 @@ u, v, w (velocity), p (pressure), T (temperature), q (specific humidity), ρ (de
 
 **What are the 7 atmospheric equations (5 groups):**  
 \- (1-3) Newton's second law (momentum in 3D)  
-\- (4) Continuity equation (conservation of mass)  
+\- (4) Conservation of mass (Continuity equation)  
 \- (5) Conservation of water vapour  
-\- (6) First law of thermodynamics (conservation of energy)  
-\- (7) Equation of state (p = ρRgT)
+\- (6) Conservation of energy (First law of thermodynamics)  
+\- (7) Equation of state (p = ρRgT) 
 
 **What is added to the 7 atmospheric equations:**  
 Model "physics": parameterisation of sub-grid processes, radiative fluxes, turbulent fluxes...
@@ -1801,8 +1809,8 @@ Model "physics": parameterisation of sub-grid processes, radiative fluxes, turbu
 \- Thermodynamics (growth / decay)  
 \- Large scale dynamics
 
-**How is sea ice thermodynamics modelled:**  
-1D heat diffusion equation for temperature inside snow and ice  
+**How is sea ice thermodynamics (temperature) modelled:**  
+1D heat diffusion equation
 
 **For sea ice how is surface and basal melting / accretion computed:**
 Energy balance at interfaces
@@ -1939,7 +1947,7 @@ Land (1.5 °C vs 0.88 °C)
 
 ![](image.png)
 
-**How has climate chnage changed temp in the troposphere and stratosphere:**  
+**How has climate change changed temp in the troposphere and stratosphere:**  
 Tropo = Warming  
 Strato = Cooling
 
@@ -2279,6 +2287,11 @@ Attribution = What is the most probable cause of the event
 **What is the risk based approach:**  
 How does the probability of a group of events happening change with anthro influence
 How much more likely did climate change make this event
+Compare Anthro world to non anthro world 
+
+**In the risk based approach what are two ways to increase extreme events:**
+\- Conditions stay the same but probability increases
+\- Probability stays the same but conditions change making it more probable 
 
 ![](image-9.png)
 
@@ -2300,9 +2313,17 @@ Heat
 \- Natural physical environment
 
 **The impact of an extreme event on a population and/or system depends on (3):**  
-\- Degree of exposure  
+\- Exposure  
 \- Vulnerability  
 \- Magnitude of event
+
+**What is vulnerability:**  
+Predisposition to negative effects
+If an extreme event happened I would be badly effected
+
+**What is exposition:**  
+Presence of people, services, infrastructure, resources in susceptible areas
+I am in a place where an extreme event could affect me
 
 **Extreme impacts don't need ... as long as ...:**  
 Extreme events
@@ -2314,7 +2335,6 @@ Vulnerability and exposure are high
 
 **What is risk and how do you calculate it:**  
 Potential for negative consequences
-
 Risk = Probability of a dangerous event \* Gravity of its consequences
 
 **What are risques potentiellement grave:**  
@@ -2331,16 +2351,8 @@ Principal risks that cause lots of harm at a large scale
 \- Water security  
 \- Peace and human mobility
 
-**What is essential to repsonding to inevitable climatic risks:**
+**What is essential to responding to inevitable climatic risks:**
 Adaptation 
-
-**What is vulnerability:**  
-Predisposition to negative effects
-If an extreme event happened I would be badly effected
-
-**What is exposition:**  
-Presence of people, services, infrastructure, resources in susceptible areas
-I am in a place where an extreme event could affect me
 
 **What is disaster risk management, and what are its goals:**  
 Disaster risk management is the process of 
