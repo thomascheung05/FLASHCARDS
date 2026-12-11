@@ -795,12 +795,11 @@ PDO
 Waters off BC change air temp and make jet stream meander  
 Leading to +/- PNA
 
-![](p19_045.png)
-
-![](p19_044.png)
-
 **During the (+)PDO phase, what makes it so the south east is colder:**  
 Jet stream brings cold air down from high latitudes
+
+![](p19_044.png)
+![](p19_045.png)
 
 **During the (+)PDO phase what determines the intensity and direction of south east NA cooling:**  
 The shape and intensity of meandering jet stream bringing cold air down
@@ -939,7 +938,7 @@ They cluster around the warm phase
 
 **How does the MJO affect El Nino:**  
 \- Strong western winds can help trigger El Nino  
-They often proceed El Nino  
+They often preceed El Nino  
 \- But it is often more active during La Nina
 
 **What is the Pineapple Express:**  
@@ -1357,10 +1356,10 @@ Long = thousands - millions of years
 \- Glacial cycles (positive feedback)  
 \- Planet thermostat (negative feedback)
 
-**What are the 3 very general steps of the carbon cycle:**  
-\- Photosynthesis  
-\- Animals eating and breathing  
-\- CO2 available again for photosynthesis
+**What are the 2 very general steps of the carbon cycle:**  
+\- Photosynthesis turns CO2 into plant mass
+\- Animals eat plants then respire CO2 
+Now CO2 available again for photosynthesis
 
 **Where is most carbon stored:**  
 Earth's crust  
@@ -1383,11 +1382,11 @@ Petagram of carbon (10^15 gC) = GtC
 **What is the name of the curve of CO2 measurements at Mauna Loa:**  
 Keeling Curve
 
-**Methane concentrations have ... compared to pre-industrial:**  
-Doubled
-
 **Why does the Keeling curve have a seasonal cycle:**  
 There is more photosynthesis during the summer and therefore less CO2.
+
+**Methane concentrations have ... compared to pre-industrial:**  
+Doubled
 
 **Carbon absorption by land plants is comparable to ... :**  
 Absorption by phytoplankton (~50/50)
@@ -1451,7 +1450,10 @@ Dissolve CO2 is removed meaning CO2 Partial Pressure in Water increase less and 
 **What is KH:**  
 Solubility of CO2  
 KH = [H2CO3] / pCO2  
-(Henry's law)
+
+![](image-26.png)
+
+![](image-25.png)
 
 **How does CO2 solubility change with temperature:**  
 Temp increases = solubility decreases
@@ -1539,7 +1541,7 @@ When there is upwelling
 \- + Bio pump becomes more efficient
 
 **What is the CO2 and Methance concentration difference between glaical and interglacial period and how much radiative forcing is this equivalent to:**
-CO2 = 80ppm
+CO2 = 80 ppm
 Methane = 300 ppb
 3 W/m^2
 
@@ -1674,6 +1676,9 @@ Rules that dictate what processes are doing inside grids based on what the equat
 \- Yin-Yang (2 limited area models coupled on 2 panels)  
 \- Cubed sphere
 
+**What issue do the Yin-Yang and cubed sphere grids try and fix:**
+Longitudes converge near the poles so the grid boxes are not the same size
+
 **What is verification:**
 The numerical model solves the equations correctly (are the equations right)  
 
@@ -1689,9 +1694,9 @@ n = number of grid points with observations
 Model Intercomparison Projects - define the conditions of standard simulations (e.g. CMIP5)
 
 **What are the 3 classical tests to evaluate climate models:**  
-\- Historic: climate of the last 50-150 years (mean state, variability, climate change)  
-\- Long term: paleoclimate (last millennium, Holocene, LGM, more distant past)  
-\- Experiments: idealised test cases (2xCO2, water hosing) - how different models respond to the same forcing
+\- Historic = climate of the last 50-150 years (mean state, variability, climate change)  
+\- Long term = paleoclimate (last millennium, Holocene, LGM, more distant past)  
+\- Experiments = idealised test cases (2xCO2, water hosing) - how different models respond to the same forcing
 
 **How can models distinguish natural vs anthropogenic effects and what is this called:**  
 Compare simulations with only natural forcings vs natural + human forcings to observations  
@@ -1715,11 +1720,13 @@ x̄obs + Anomaly ((xmod(t) - x̄mod))
 **What is a variable bias correction (from quasi-equilibrium):**  
 Correction based on previous simulations compared to observations  
 e.g. if model systematically underestimates warming trend, amplify the long-term trend
+
 ![](image-23.png)
 
 **What is model drift:**  
 Model starting far from its equilibrium slowly drifts towards it  
 Or vice versa
+
 ![](image-24.png)
 
 **What technique do we use to correct for model drift:**
@@ -1796,7 +1803,8 @@ u, v, w (velocity), p (pressure), T (temperature), q (specific humidity), ρ (de
 \- (7) Equation of state (p = ρRgT) 
 
 **What is added to the 7 atmospheric equations:**  
-Model "physics": parameterisation of sub-grid processes, radiative fluxes, turbulent fluxes...
+Model "physics"
+Parameterisation of sub-grid processes, radiative fluxes, turbulent fluxes...
 
 **How many equations for the ocean and what are the unknowns:**  
 5 equations  
@@ -1827,7 +1835,7 @@ Energy balance at interfaces
 ∂H/∂t = -∇·(umH) + Mb  
 Change in thickness = transport + mass balance (accumulation - melting)
 
-**What is the land surface temperature energy balance:**  
+**What is the land surface temperature energy balance (5 term sum):**  
 ρcp hsu ∂Ts/∂t = (1-α)Fsol + FIR↓ + FIR↑ + FSE + FLE + Fcond  
 Net solar + IR down/up + sensible + latent + conduction (+ snow melt/accumulation)
 
@@ -1847,7 +1855,7 @@ They are transported and diffused by the ocean flow
 **What are sources of uncertainty in climate models (3):**  
 \- Parameterisations / approximations of unresolved processes  
 \- Resolution (discrete solution)  
-\- Inputs: forcings and boundary conditions (+ model biases / drift)
+\- Inputs (forcings and boundary conditions (+ model biases / drift))
 
 ## Lecture 7.1:
 
