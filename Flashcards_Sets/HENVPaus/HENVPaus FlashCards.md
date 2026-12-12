@@ -1633,11 +1633,9 @@ Eat less meat
 **Observed methane concentration is a result of:**  
 Balance between sources and sinks (oxidation of methane)
 
-**What is the first step of methane oxidation:**  
+**What is the Methane OH oxidation in the amtosphere equation and its NET equations (2):**
 CH4 + OH → CH3 + H2O
-
-**What is the net methane oxidation reaction:**  
-CH4 + 10O2 → CO2 + H2O + 5O3 + 2OH
+![](image-27.png)
 
 ## Lecture 6.0:
 
@@ -1726,13 +1724,13 @@ x̄obs + Anomaly ((xmod(t) - x̄mod))
 
 **What is a variable bias correction (from quasi-equilibrium):**  
 Correction based on previous simulations compared to observations  
-e.g. if model systematically underestimates warming trend, amplify the long-term trend
+e.g. if model systematically underestimates warming trend, amplify the long-term trend 
 
 ![](image-23.png)
 
 **What is model drift:**  
-Model starting far from its equilibrium slowly drifts towards it  
-Or vice versa
+Model starting far from its equilibrium (at instrumental data) slowly drifts towards it  
+We correct for this drift so it stays on same path and instrumental 
 
 ![](image-24.png)
 
@@ -2202,20 +2200,11 @@ Uncertainty and regional differences
 \- East asia
 \- Australia 
 
-**It is … that tropical cyclone rainfall will increase:**  
-Very probable
-
-**How will the latitude of max intensity for tropical cyclones change in the western north pacific and what is the confidence for this:**  
-Shift poleward  
-Probable
-
-**How will tropical cyclone frequency change and what is its confidence:**  
-Less or the same number of storms but more intense   
-Probable
-
-**For tropical cyclones how will peak wind speed and the share of Cat 4-5 storms change and what is the confidence on this:**  
-Increase  
-Very probable
+**How will climate change affect tropical cyclones (4):**
+\- More rain
+\- Less or same number of storm
+\- Poleward shift of lat of max intensity 
+\- Increase in peak windspeed
 
 **The frequency or intensity of all extreme events has increased and will keep increasing with stronger warming, Except:**  
 Cold waves
@@ -2738,7 +2727,7 @@ Rodinia (1.1 billion to 750 Myr ago)
 \- Glacial debris in regions that were likely tropical 600-700 Myr ago  
 \- Strong drop in δ13C of sediments, from a drop in biological productivity due to cold temps and ice covered oceans
 
-**What are the stages leading into Snowball Earth:**  
+**What are the stages leading into Snowball Earth (3):**  
 1\. Rodinia breaks up, mostly tropical land and large igneous provinces: more precip removes CO2 and erodes rock faster, land has higher albedo than ocean  
 2\. Big sulfur rich volcanic eruptions, temp drops a lot, no effective weathering negative feedback due to continent position, most organisms die  
 3\. Mean temp drops to -50°C, sea ice up to 1 km thick, ice-albedo feedback keeps cooling
@@ -2746,7 +2735,7 @@ Rodinia (1.1 billion to 750 Myr ago)
 **Why doesn't Earth stay a Snowball forever:**  
 The carbon cycle stops (no weathering) so volcanic CO2 accumulates in the atmosphere
 
-**What are the stages of the Snowball exit (Hothouse aftermath):**  
+**What are the stages of the Snowball exit (4) (Hothouse aftermath):**  
 1\. CO2 rises, greenhouse warming  
 2\. Sea ice melts, albedo drops, more heat absorbed  
 3\. Tropical water evaporates, water vapour adds to greenhouse effect, surface temp reaches 40°C  
