@@ -207,7 +207,9 @@ More GHG effect
 
 **What is the formula for effective radiating level:**  
 (temp surface - 255) / lapse rate  
-255 = effective emission temp
+
+**What is Earth effective emission temp:**
+255k
 
 ## Lecture 01.2:
 
@@ -1198,9 +1200,9 @@ Around 4 W/m2
 1.5 to 4.5 K
 
 **Why is the IPCC ECS range so high:** 
-It only considers plank feedbacks (very negative)
-And does not consider other positive feedbacks that inc ECS 
-(complicated feedbaks like clouds, albedo, water vapour)
+Unlike the model prediction the IPCC includes other positive feedbacks
+There is a lot of uncertainties with these positive feedbacks
+(Feedbaks like clouds, albedo, water vapour)
 
 ![](p28_060.png)
 
@@ -1447,6 +1449,10 @@ When CO2 dissolves it reacts with carbonate right away which converts it to bica
 **What is the effect of the CO2 chemical buffer:**
 Dissolve CO2 is removed meaning CO2 Partial Pressure in Water increase less and the Ocean can continue uptaking CO2
 
+**How does the buffer reaction reduce ocean acidification:**
+No buffer = CO2 dissolves and dissociates step by step releasing H+
+With buffer = CO2 reacts with carboante direclty and releases no H+
+
 **What is KH:**  
 Solubility of CO2  
 KH = [H2CO3] / pCO2  
@@ -1584,8 +1590,9 @@ Mostly in shallow seas
 During subduction limestone transformed into silico-calcic rocks  
 CaCO3 + SiO2 → CaSiO3 + CO2
 
-**When is matamorphised CO2 returned to atmosphere:**
-Volcanic eruption 
+**How is CO2 returned to the atmosphere after metamorphism:**
+Metamorphic reaction relases CO2
+CO2 reaches surface through volcanic eruptions
 
 **What is weathering in the long term carbon cycle (2):**  
 CaSiO3 + H2CO3 → CaCO3 + SiO2 + H2O
