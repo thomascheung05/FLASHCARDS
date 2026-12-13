@@ -2653,7 +2653,8 @@ The colder it gets / the more precpip there is the higher concentration of O16 c
 Less sea ice so more winter precip so more fractionation 
 
 **How do cave deposits record precip:**  
-Changes in oxygen isotope composition: more rain = lighter isotopes
+Changes in oxygen isotope composition 
+More rain = lighter isotopes
 
 **How do marine sediment cores record temp:**  
 Changes in the isotopic composition of shells when they form (ex foraminifera)
