@@ -33,7 +33,7 @@ Condensation
 
 **Why does temperature decrease with height in the troposphere and mesophere:**
 The layer below it is heater (Surface/Stratosphere)
-As we increase in heigth pressure decreases therefore there is less heat per unit area
+As we increase in height pressure decreases therefore there is less heat per unit area
 
 **Why does temperature increase with height in the stratosphere:**  
 Ozone absorbs UV
@@ -658,10 +658,9 @@ December
 \- El nino like condos
 
 **How does the walker ocean thermostat mechanism related to the GHG effect:**  
-The opposite effect occurs  
-East warms more than west  
-More trade winds  
-La nina conditions
+The warm pool is already warm so it warms less than the east pacific
+Temp gradient decreases
+El Nino conditions 
 
 **What do El Nino conditions look like:**  
 Warm pool extends into center of pacific and SA coast is warm
@@ -818,7 +817,15 @@ Iceland and Azores
 
 ![](p20_046.png)
 
-**The concentration of low arctic pressure of the (+)NAO phase leads to:**  
+**What is the artic osscilation:**
+NAO applied to entire NH
+(Not just N Atlantic)
+
+**Besides the NAO what are the other two patterns in the N Atlantic:**
+\- Scandanavian
+\- East Atlantic
+
+**The concentration of low arctic pressure of the (+)NAO phase leads to:**
 Strong polar vortex - colder
 
 **(+)NAO give what kind of winters:**  
