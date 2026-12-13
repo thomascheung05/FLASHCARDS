@@ -173,6 +173,7 @@
   <select id="lecture" aria-label="Filter by lecture"></select>
   <label class="toggle"><input type="checkbox" id="markedOnly"> Marked only</label>
   <label class="toggle"><input type="checkbox" id="shuffle"> Shuffle</label>
+  <label class="toggle" title="Show the answer first and flip to the question"><input type="checkbox" id="answerFirst"> Answer first</label>
 </div>
 
 <main>
@@ -352,6 +353,7 @@
     lecture: document.getElementById("lecture"),
     markedOnly: document.getElementById("markedOnly"),
     shuffle: document.getElementById("shuffle"),
+    answerFirst: document.getElementById("answerFirst"),
     card: document.getElementById("card"),
     meta: document.getElementById("meta"),
     face: document.getElementById("face"),
@@ -536,12 +538,17 @@
 
     const number = "Card " + card.num + " of " + card.of;
     el.meta.textContent = [card.lecture || "Unsorted", number, card.topic].filter(Boolean).join(" · ");
-    el.flip.textContent = flipped ? "Show question" : "Show answer";
+    const answerFirst = el.answerFirst.checked;
+    const onAnswerSide = answerFirst ? !flipped : flipped;
+    el.flip.textContent = onAnswerSide ? "Show question" : "Show answer";
 
     el.faceText.textContent = "";
     el.card.querySelectorAll("img").forEach(function (img) { img.remove(); });
 
-    if (!flipped) {
+    // Normally the question is on the front and the answer on the back.
+    // With "Answer first" on, the sides swap: the answer (and its images)
+    // is shown first, and flipping reveals the question.
+    if (!onAnswerSide) {
       el.faceText.textContent = card.question;
     } else {
       renderAnswer(el.faceText, card.answer);
@@ -596,6 +603,8 @@
   el.lecture.addEventListener("change", function () { rebuildOrder(); render(); });
   el.markedOnly.addEventListener("change", function () { rebuildOrder(); render(); });
   el.shuffle.addEventListener("change", function () { rebuildOrder(); render(); });
+  // Changing the side only swaps what the current card shows; the deck and position stay the same.
+  el.answerFirst.addEventListener("change", function () { flipped = false; render(); });
 
   el.clearBtn.addEventListener("click", function () {
     if (!marks.size) { toast("No marks to clear"); return; }

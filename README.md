@@ -31,4 +31,6 @@ Settings → Pages → Build and deployment → Source, and choose **GitHub Acti
 
 To change cards, edit the `.md` file and push. The Pages workflow rebuilds the site, usually within a minute or two.
 
+The **Answer first** checkbox (next to Shuffle) swaps the sides: the answer shows first and flipping reveals the question. It works with lectures, shuffle and marked-only.
+
 Marks are stored per browser. The ☾ Dark / ☀ Light button switches the theme and remembers the choice; until you pick one, it follows your device setting.

@@ -1962,10 +1962,10 @@ CO2
 **What has compensated for a part of GHG warming:**
 Tropospheric Aerosols
 
-**There has been how much warming during the 2011-2020 period:**  
+**!!!There has been how much ATMOSPHERIC warming during the 2011-2020 period:**  
 +1.09 deg C relative to 1850-1900 base period
 
-**When did warming accelerate:**  
+**When did atmospheric warming accelerate:**  
 After 1970
 
 **What region warms the most:**  
@@ -2008,6 +2008,10 @@ Increased
 **How is the water balance dominated differently in the ocean and on land:**  
 Land = more rain  
 Ocean = more evaporation
+
+**!!!Where has relative humidity decreased:**
+Over land
+More room for air and limited water over land
 
 **Monsoon precipitation has ... since the 1981 with a ... confidence:**  
 increased with a medium confidence
@@ -2305,6 +2309,9 @@ Attribution = What is the most probable cause of the event
 **What are tools for attribution of extreme events (2):**  
 \- Observational data  
 \- Model simulations
+
+**!!!What is a limitation to extreme event data:**
+Extreme events are rare therefore less data
 
 **What are the two main approaches to the attribution of extreme events:**  
 \- Risk based approach  
