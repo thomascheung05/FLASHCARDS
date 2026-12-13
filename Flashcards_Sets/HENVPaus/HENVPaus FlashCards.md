@@ -909,6 +909,11 @@ The AMOC
 **The AMO is defined by this climate variable:**  
 North Atlantic SST
 
+**How is the AMO signal determined:**
+Look at Atlantic SST anomalie and remove external variance (natural fluctuation, GHG) to only get AMO signal
+
+![](image-28.png)
+
 **What are the effects of a hot phase AMO (5):**  
 \- Stronger west africa monsoon  
 \- Stronger summer indian monsoon  
