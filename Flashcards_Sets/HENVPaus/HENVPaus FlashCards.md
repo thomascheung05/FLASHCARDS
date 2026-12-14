@@ -1254,6 +1254,8 @@ Water vapour
 **Why is water such a strong GHG:**  
 Absorbs widely across infrared
 
+![](image-29.png)
+
 **Why do we talk more about CO2 than water vapour in terms of climate warming:**  
 \- CO2 has longer atmospheric lifetime  
 \- We have direct impact on CO2 emissions
@@ -1565,7 +1567,7 @@ When there is upwelling
 \- Colder -> glaciation -> Ocean holds more CO2 -> Colder 
 \- + Bio pump becomes more efficient
 
-**What is the CO2 and Methance concentration difference between glaical and interglacial period and how much radiative forcing is this equivalent to:**
+**What is the CO2 and Methane concentration difference between glaical and interglacial period and how much radiative forcing is this equivalent to:**
 CO2 = 80 ppm
 Methane = 300 ppb
 3 W/m^2
@@ -1688,6 +1690,7 @@ Rules that dictate what processes are doing inside grids based on what the equat
 (+ ice sheets and meltwater when not explicitly modelled, slow responses / feedbacks over long timescales)
 
 **What are examples of boundary conditions (3):**  
+A state of the system that you perscribe and stays fixed 
 \- Orography and bathymetry  
 \- Land/sea mask  
 \- Land surface properties (vegetation, roughness, lakes, rivers)
@@ -2453,7 +2456,8 @@ We would expect a colder (frozen) Earth but it was actually warm
 Ice sheets can only form when continents are at high (polar) latitudes, because you need stable land at high latitudes for ice sheets to grow
 
 **Why is there no ocean floor older than ~280 My:**  
-Ocean crust gets recycled through subduction; before that there was a single continent (Pangea) and a single ocean (Panthalassa)
+Ocean crust gets recycled through subduction
+Before that there was a single continent (Pangea) and a single ocean (Panthalassa)
 
 **How fast does new lithosphere form at spreading ridges:**  
 About the speed a fingernail grows
