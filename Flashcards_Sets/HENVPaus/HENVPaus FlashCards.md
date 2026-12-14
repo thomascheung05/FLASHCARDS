@@ -657,7 +657,7 @@ December
 
 \- El nino like condos
 
-**How does the walker ocean thermostat mechanism related to the GHG effect:**  
+**How is the walker ocean thermostat mechanism related to the GHG effect:**  
 The warm pool is already warm so it warms less than the east pacific
 Temp gradient decreases
 El Nino conditions 
@@ -942,13 +942,10 @@ Rainfall anomalies
 \- Area of high rainfall  
 \- Followed by low rainfall before and after
 
-**How does the MJO affect monsoons:**  
-Warm phase - clear skies and calm winds warm SST  
-“Primes” monsoons making them stronger
-
-**How does the MJO affect cyclones:**
-Ideal conditions for tropical cyclones
-They cluster around the warm phase
+**How does the MJO affect monsoons and storms (3):**
+\- Rainy middle part increases them 
+\- Supressed rainfall anomaly before and after centre supresses them  
+\- BUT for monsoons the dry part of MJO primes the ocean and leaves ideal conditions for strong monsoon when wet part comes
 
 **How does the MJO affect El Nino:**  
 \- Strong western winds can help trigger El Nino  
@@ -1668,9 +1665,6 @@ A mathematical representation of the climate system derived from physical, biolo
 
 **Climate models give a discrete solution in space and time, what does this mean:**  
 Results are averages over regions (size depends on model resolution) and for specific times
-
-**What was one of the first major uses of digital computers after WW2:**  
-Numerical weather prediction (NWP)  
 
 **How did models evolve over time drastically increasing complexity:**
 Adding 1 new component/process at at time
