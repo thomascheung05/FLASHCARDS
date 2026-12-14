@@ -1106,7 +1106,7 @@ More wind means more salt picked up into atmosphere
 **What is causing aerosols over africa:**  
 Sand
 
-**!!!What anthro earosol is particularly reflective and a good cloud seeder:**
+**What anthro earosol is particularly reflective and a good cloud seeder:**
 Sulfate
 
 **What is the ice albedo feedback:**  
@@ -1133,9 +1133,8 @@ Sulfate
 
 ![](p27_055.png)
 
-**!!!Why does the atmosphere heat more than the land at the tropics:**  
+**Why does the atmosphere heat more than the land at the tropics:**  
 High evaporation rate cools the surface and releases latent heat in the atmosphere
-AND no moisture to transport it upwards
 
 **Dans la région tropic, le réchauffement climatique plus élevé est détecté en altitude à cause de la chaleur sensible vrai ou faux:**  
 False, it’s because of latent heat
@@ -1147,8 +1146,9 @@ False, it’s because of latent heat
 \- More Energy is emitted at same temp  
 \- Earth warms
 
-**Why does the surface warm more than the atmosphere at the poles:**  
+**!!!Why does the surface warm more than the atmosphere at the poles:**  
 Very stable atmosphere so warming gets stuck at surface and does not mix upwards
+AND no moisture to transport it upwards
 
 **Cloud feedback depends heavily on this cloud characteristic:**  
 The height of the clouds
@@ -1237,7 +1237,7 @@ Non Planck feedbacks λ= +2 (calculated from λ= sum of all λ)
 Non planck feedbacks are positive and cause climate instability  
 But the negative planck feedback outbalances this and makes climate stable overall
 
-**!!!Plancks feedback = -3.3, which indicates the relationship between warming and energy is:**
+**Plancks feedback = -3.3, which indicates the relationship between warming and energy is:**
 Each degree of warming adds about 3.3 W/m² to the OLR
 
 ## Lecture 5.1:
