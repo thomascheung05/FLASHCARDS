@@ -1106,7 +1106,7 @@ More wind means more salt picked up into atmosphere
 **What is causing aerosols over africa:**  
 Sand
 
-**!!!What anthro earosol is particularly reflective and a good cloud seeder:**
+**What anthro earosol is particularly reflective and a good cloud seeder:**
 Sulfate
 
 **What is the ice albedo feedback:**  
@@ -1146,7 +1146,7 @@ False, it’s because of latent heat
 \- More Energy is emitted at same temp  
 \- Earth warms
 
-**!!!Why does the surface warm more than the atmosphere at the poles:**  
+**Why does the surface warm more than the atmosphere at the poles:**  
 Very stable atmosphere so warming gets stuck at surface and does not mix upwards
 AND no moisture to transport it upwards
 
@@ -1192,7 +1192,7 @@ Because there is a linear relationship with ΔTs
 
 ![](p28_058.png)
 
-**!!!What is Planck feedback:**
+**What is Planck feedback:**
 As the earth warms it releases more heat
 
 **What is the standard measure of climate sensitivity:**  
@@ -1237,7 +1237,7 @@ Non Planck feedbacks λ= +2 (calculated from λ= sum of all λ)
 Non planck feedbacks are positive and cause climate instability  
 But the negative planck feedback outbalances this and makes climate stable overall
 
-**!!!Plancks feedback = -3.3, which indicates the relationship between warming and energy is:**
+**Plancks feedback = -3.3, which indicates the relationship between warming and energy is:**
 Each degree of warming adds about 3.3 W/m² to the OLR
 
 ## Lecture 5.1:
@@ -1959,7 +1959,7 @@ CO2
 **What has compensated for a part of GHG warming:**
 Tropospheric Aerosols
 
-**!!!There has been how much ATMOSPHERIC warming during the 2011-2020 period:**  
+**There has been how much ATMOSPHERIC warming during the 2011-2020 period:**  
 +1.09 deg C relative to 1850-1900 base period
 
 **When did atmospheric warming accelerate:**  
@@ -2006,7 +2006,7 @@ Increased
 Land = more rain  
 Ocean = more evaporation
 
-**!!!Where has relative humidity decreased:**
+**Where has relative humidity decreased:**
 Over land
 More room for air and limited water over land
 
@@ -2307,7 +2307,7 @@ Attribution = What is the most probable cause of the event
 \- Observational data  
 \- Model simulations
 
-**!!!What is a limitation to extreme event data:**
+**What is a limitation to extreme event data:**
 Extreme events are rare therefore less data
 
 **What are the two main approaches to the attribution of extreme events:**  
@@ -2458,6 +2458,7 @@ Ice sheets can only form when continents are at high (polar) latitudes, because 
 **Why is there no ocean floor older than ~280 My:**  
 Ocean crust gets recycled through subduction
 Before that there was a single continent (Pangea) and a single ocean (Panthalassa)
+So many of the oceans that are spreading now did no exist
 
 **How fast does new lithosphere form at spreading ridges:**  
 About the speed a fingernail grows
@@ -2508,7 +2509,7 @@ More physical weathering = more surface area for chemical weathering / CO2 react
 \- Precipitation: increase raises weathering / erosion  
 \- Vegetation: increase raises weathering (~2 to 10x faster, roots break rocks), and vegetation increases with temp and CO2
 
-**What is the weathering thermostat:**  
+**What is the weathering / Earth's thermostat:**  
 Weathering is a negative feedback for CO2. When temp rises, weathering rates increase and remove more CO2, cooling the climate (and vice versa)
 
 **What are the 3 orbital parameters and their periods:**  
